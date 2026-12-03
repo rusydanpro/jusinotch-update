@@ -1,9 +1,9 @@
 {
-  "build": 1,
-  "version": "1.0",
+  "build": 2,
+  "version": "1.1",
   "file": "JusiNotch-Setup.exe",
-  "size": 57627637,
-  "sha256": "c73e41cee38d9d7ef01e99b092adc8c2f7f13eb73c3012e07faeed8bde1c90ae",
-  "notesId": "Pembaruan otomatis",
-  "notesEn": "Automatic updates"
+  "size": 57637432,
+  "sha256": "e726ff1d1468e7ae53011c67052463261c395cce00fcb156ebe939a41ef793dc",
+  "notesId": "Versi 1.1: paket 1 bulan, 6 bulan, 1 tahun",
+  "notesEn": "Version 1.1: monthly, 6-month and yearly plans"
 }
