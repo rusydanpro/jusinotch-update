@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.1</title>
-            <pubDate>Thu, 03 Dec 2026 15:25:25 +0700</pubDate>
-            <sparkle:version>1.1</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <title>1.0</title>
+            <pubDate>Thu, 03 Dec 2026 23:07:52 +0700</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Menambahkan pembaruan otomatis.
+            <description sparkle:format="markdown"><![CDATA[Rilis pertama JusiNotch.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.1/JusiNotch-1.1-update.zip" length="2878670" type="application/octet-stream" sparkle:edSignature="HZ/kdBBU+iCfElt2ELQgq/cWBkcv2R42hmBndE3yh/rBqxE4JVr28d9qtR50Icf9Ec7pQbRoTubAIlzdHcMhAg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0/JusiNotch-1.0-update.zip" length="2834809" type="application/octet-stream" sparkle:edSignature="ymBYqPOFhbKnGDCP5T2QczqYoQavss1bypP2zwDT/wawpEf/lWEuOIME0EA4ppILIBpMYPGRj3KjLUzNjUVUBQ=="/>
         </item>
     </channel>
 </rss>
