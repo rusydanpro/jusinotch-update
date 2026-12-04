@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.1</title>
-            <pubDate>Fri, 04 Dec 2026 05:02:09 +0700</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <title>1.2</title>
+            <pubDate>Fri, 04 Dec 2026 19:16:33 +0700</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Paket baru: 1 bulan, 6 bulan, 1 tahun, atau selamanya. Token lama tetap berlaku.
+            <description sparkle:format="markdown"><![CDATA[Baru: lirik mengambang bergaya story. Opacity bisa diatur, bisa digeser dan diubah ukurannya. Nyalakan lewat tombol di kartu musik atau menu bar.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.1/JusiNotch-1.1-update.zip" length="2851647" type="application/octet-stream" sparkle:edSignature="1omVyorVOpWZDGEaWiR6G7up3N21tAuGkALN3Kafj/eW7hS8T3m5JhKcOO9LmyZSfr8aFXFr/Y7AOPFkWc3ODg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.2/JusiNotch-1.2-update.zip" length="3009951" type="application/octet-stream" sparkle:edSignature="aYufp2eCiOyWsyWtXm0M/ofKoMAiu1QblN/P0rz3Age6g4xVnZtH8An1WKhwgRhaAXeK09Gcnxl88AZ/5WlUCA=="/>
         </item>
     </channel>
 </rss>
