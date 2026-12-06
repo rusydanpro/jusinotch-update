@@ -1,9 +1,9 @@
 {
-  "build": 4,
+  "build": 5,
   "version": "1.3",
   "file": "JusiNotch-Setup.exe",
-  "size": 94110262,
-  "sha256": "115d7d0c15c3e32f69a52bc1c3926e10671b0f5847b41f470cf7e385613d8861",
-  "notesId": "5 tab baru (Klip \u0026 Sakelar), lirik gaya Spotify, Screen Saver Musik, Objek PNG, rincian Bersih \u0026 RAM",
-  "notesEn": "5 tabs (Clips \u0026 Switches), Spotify-style lyrics, Music Screen Saver, Object PNG, detailed Clean \u0026 RAM"
+  "size": 94140215,
+  "sha256": "677b998d896d3c9ffa1d37a6f68f96761989f615cd47d95ef1f250aaf268c81f",
+  "notesId": "Live Banner Screen Saver kini mulus tanpa jeda hitam \u0026 tidak macet; perbaikan layar hitam Screen Saver; lirik Spotify lebih rapi; scrollbar \u0026 fullscreen diperbaiki",
+  "notesEn": "Seamless Live Banner loop, no more Screen Saver black screen, tidier Spotify lyrics, scrollbar and fullscreen fixes"
 }
