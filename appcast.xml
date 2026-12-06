@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.3</title>
-            <pubDate>Sat, 05 Dec 2026 11:45:52 +0700</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <title>1.4</title>
+            <pubDate>Mon, 07 Dec 2026 01:15:16 +0700</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru di 1.3: Screen Saver Musik asli macOS (lirik bergulir gaya Spotify, video latar lagu, dan wallpaper bawaan), tab Sakelar cepat (Mode Gelap, Tetap Nyala, Zona Desktop, Buka Kunci Wajah, Pomodoro), tab Klip (riwayat salinan otomatis terhapus 1 jam), potong objek PNG otomatis tanpa latar di tangkap layar, serta penghematan daya.
+            <description sparkle:format="markdown"><![CDATA[Baru di 1.4: tombol Rapikan bisa ditekan berulang untuk mencoba susunan jendela lain sampai cocok (Batalkan tetap mengembalikan posisi awal), preset PNG Ringan dan PNG Hemat di Studio Plus untuk mengecilkan PNG langsung di Mac, serta paket Plus (Studio PDF, Media, Perekam Layar, Privasi & QR).
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.3/JusiNotch-1.3-update.zip" length="3865641" type="application/octet-stream" sparkle:edSignature="goDI7lXVoO30zMufDsuAv18mwDE8pxsfcDg0WUVgBpsyk+G9VgBzLQjuRqyrySWueoND7hTqMMMF9bBr5iP3DA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.4/JusiNotch-1.4-update.zip" length="4463534" type="application/octet-stream" sparkle:edSignature="PRhdnlfEcUESbTfnHUs5xCj1hQgBODwg73F8uKbFwwRInBJcEy+mDsk7foYCrzhE81z1wpO7xD6kAcXNex4ADw=="/>
         </item>
     </channel>
 </rss>
