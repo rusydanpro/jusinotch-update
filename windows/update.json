@@ -1,9 +1,9 @@
 {
-  "build": 6,
-  "version": "1.3",
+  "build": 7,
+  "version": "1.4",
   "file": "JusiNotch-Setup.exe",
-  "size": 94148318,
-  "sha256": "6d312bc86a6a1ac545458532db452c00b6548a1e425f9c9d606bcc0833db8288",
-  "notesId": "Perbaikan screen saver: lirik lebih stabil dan bezel ikon Tools lebih tipis.",
-  "notesEn": "Screen saver lyric stability and thinner Tools icon bezels."
+  "size": 94145108,
+  "sha256": "814459e92e8ae185a89606a43dbfd9ef8cf245bccf9acc558815b15b53f71552",
+  "notesId": "Plus: workspace QR dan privasi, optimasi media, PDF, serta rekam layar hingga 1080p. Perbaikan kestabilan dan tampilan.",
+  "notesEn": "Plus: QR and privacy workspace, media optimization, PDF, and screen recording up to 1080p. Stability and visual fixes."
 }
