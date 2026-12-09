@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.4</title>
-            <pubDate>Mon, 07 Dec 2026 01:15:16 +0700</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <title>1.5</title>
+            <pubDate>Thu, 10 Dec 2026 00:44:06 +0700</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru di 1.4: tombol Rapikan bisa ditekan berulang untuk mencoba susunan jendela lain sampai cocok (Batalkan tetap mengembalikan posisi awal), preset PNG Ringan dan PNG Hemat di Studio Plus untuk mengecilkan PNG langsung di Mac, serta paket Plus (Studio PDF, Media, Perekam Layar, Privasi & QR).
+            <description sparkle:format="markdown"><![CDATA[Rekam Layar kini masuk paket Basic. Tab Tools: Studio Plus menjadi Studio. Pemakaian CPU dan memori lebih ringan.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.4/JusiNotch-1.4-update.zip" length="4463534" type="application/octet-stream" sparkle:edSignature="PRhdnlfEcUESbTfnHUs5xCj1hQgBODwg73F8uKbFwwRInBJcEy+mDsk7foYCrzhE81z1wpO7xD6kAcXNex4ADw=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.5/JusiNotch-1.5-update.zip" length="8739237" type="application/octet-stream" sparkle:edSignature="rRTBaENO7LdYtBKFMwY6L+rod/ktaTC/nk+IidatCKIE16k+v/HyN9pdO2OvAj3+IJG1g9ACsLxDMYn+vpRfBg=="/>
         </item>
     </channel>
 </rss>
