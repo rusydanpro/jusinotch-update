@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.5</title>
-            <pubDate>Thu, 10 Dec 2026 00:44:06 +0700</pubDate>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <title>1.6</title>
+            <pubDate>Sat, 12 Dec 2026 02:05:16 +0700</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Rekam Layar kini masuk paket Basic. Tab Tools: Studio Plus menjadi Studio. Pemakaian CPU dan memori lebih ringan.
+            <description sparkle:format="markdown"><![CDATA[Mode multi bahasa: Indonesia, Inggris, Mandarin, Spanyol, Hindi, Arab, Portugis, Jepang (menu bar > Bahasa). Paket Max: kursor dan keyboard bersama Mac dan Windows. Perpindahan tab Bersih ke Sakelar lebih mulus.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.5/JusiNotch-1.5-update.zip" length="8739237" type="application/octet-stream" sparkle:edSignature="rRTBaENO7LdYtBKFMwY6L+rod/ktaTC/nk+IidatCKIE16k+v/HyN9pdO2OvAj3+IJG1g9ACsLxDMYn+vpRfBg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.6/JusiNotch-1.6-update.zip" length="8870063" type="application/octet-stream" sparkle:edSignature="WBU53A0MsKXAn6c4wF4qSYN07Al5hBOfwQbREaGFhucM6nDY3SSHECZyM8mbE2RG+rznBzyZGg8jgkwX/FGxCg=="/>
         </item>
     </channel>
 </rss>
