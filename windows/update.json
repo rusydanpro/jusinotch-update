@@ -1,9 +1,9 @@
 {
-  "build": 7,
+  "build": 8,
   "version": "1.4",
   "file": "JusiNotch-Setup.exe",
-  "size": 94145108,
-  "sha256": "814459e92e8ae185a89606a43dbfd9ef8cf245bccf9acc558815b15b53f71552",
-  "notesId": "Plus: workspace QR dan privasi, optimasi media, PDF, serta rekam layar hingga 1080p. Perbaikan kestabilan dan tampilan.",
-  "notesEn": "Plus: QR and privacy workspace, media optimization, PDF, and screen recording up to 1080p. Stability and visual fixes."
+  "size": 95012304,
+  "sha256": "d7c98a26dfea565a7ce5168c9e235964e48c00b67fb3ad5a838ed20228da7a4b",
+  "notesId": "Max: berbagi kursor, clipboard, dan berkas Windows-Mac (paket Max). 8 bahasa: Indonesia, Inggris, Mandarin, Spanyol, Hindi, Arab, Portugis, Jepang. Rekam layar gratis di Basic. Perbaikan screen saver dan lirik.",
+  "notesEn": "Max: shared cursor, clipboard and files between Windows and Mac (Max plan). 8 languages: Indonesian, English, Chinese, Spanish, Hindi, Arabic, Portuguese, Japanese. Screen recording is free in Basic. Screen saver and lyrics fixes."
 }
