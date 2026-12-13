@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.7</title>
-            <pubDate>Sun, 13 Dec 2026 12:16:10 +0700</pubDate>
-            <sparkle:version>9</sparkle:version>
-            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <title>1.8</title>
+            <pubDate>Sun, 13 Dec 2026 12:52:32 +0700</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Harga di layar aktivasi kini mengikuti mata uang bahasa pengguna (perkiraan, penagihan tetap rupiah). Bahasa sistem yang belum didukung otomatis memakai Inggris. Email permintaan token kini menyertakan bahasa pengguna.
+            <description sparkle:format="markdown"><![CDATA[Halaman plan baru yang lebih hidup, warna Max keemasan, tab Alat menyesuaikan paket, dan email permintaan token yang sudah terisi otomatis.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.7/JusiNotch-1.7-update.zip" length="8871881" type="application/octet-stream" sparkle:edSignature="138OhLPreacocZEnkYJkqQNyZqpVLs8k1S/8Vq7c/U3KXqE4Q6tp9Ljbl2uUmmN6uS3esB59yrMpfjnB9slHAQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.8/JusiNotch-1.8-update.zip" length="8900546" type="application/octet-stream" sparkle:edSignature="vyYoOZJbgYF+cDKVXoCmZmZFEQdVOzLEMwa50pq06df7B7ehMqFrTfQ2H3duC0/j4jTTeu9duOv02QU9P8AYBQ=="/>
         </item>
     </channel>
 </rss>
