@@ -1,9 +1,9 @@
 {
-  "build": 8,
-  "version": "1.4",
+  "build": 9,
+  "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95012304,
-  "sha256": "d7c98a26dfea565a7ce5168c9e235964e48c00b67fb3ad5a838ed20228da7a4b",
-  "notesId": "Max: berbagi kursor, clipboard, dan berkas Windows-Mac (paket Max). 8 bahasa: Indonesia, Inggris, Mandarin, Spanyol, Hindi, Arab, Portugis, Jepang. Rekam layar gratis di Basic. Perbaikan screen saver dan lirik.",
-  "notesEn": "Max: shared cursor, clipboard and files between Windows and Mac (Max plan). 8 languages: Indonesian, English, Chinese, Spanish, Hindi, Arabic, Portuguese, Japanese. Screen recording is free in Basic. Screen saver and lyrics fixes."
+  "size": 95018440,
+  "sha256": "7a02ce9a3c7e4be2329f591d32b81a90be7eb41bd113d1d1d3ca3118543cfcaa",
+  "notesId": "Versi pertama",
+  "notesEn": "First version"
 }
