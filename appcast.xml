@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.6</title>
-            <pubDate>Sat, 12 Dec 2026 02:05:16 +0700</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+            <title>1.7</title>
+            <pubDate>Sun, 13 Dec 2026 12:16:10 +0700</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Mode multi bahasa: Indonesia, Inggris, Mandarin, Spanyol, Hindi, Arab, Portugis, Jepang (menu bar > Bahasa). Paket Max: kursor dan keyboard bersama Mac dan Windows. Perpindahan tab Bersih ke Sakelar lebih mulus.
+            <description sparkle:format="markdown"><![CDATA[Harga di layar aktivasi kini mengikuti mata uang bahasa pengguna (perkiraan, penagihan tetap rupiah). Bahasa sistem yang belum didukung otomatis memakai Inggris. Email permintaan token kini menyertakan bahasa pengguna.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.6/JusiNotch-1.6-update.zip" length="8870063" type="application/octet-stream" sparkle:edSignature="WBU53A0MsKXAn6c4wF4qSYN07Al5hBOfwQbREaGFhucM6nDY3SSHECZyM8mbE2RG+rznBzyZGg8jgkwX/FGxCg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.7/JusiNotch-1.7-update.zip" length="8871881" type="application/octet-stream" sparkle:edSignature="138OhLPreacocZEnkYJkqQNyZqpVLs8k1S/8Vq7c/U3KXqE4Q6tp9Ljbl2uUmmN6uS3esB59yrMpfjnB9slHAQ=="/>
         </item>
     </channel>
 </rss>
