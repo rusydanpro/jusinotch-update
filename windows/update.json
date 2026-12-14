@@ -1,9 +1,9 @@
 {
-  "build": 9,
+  "build": 10,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95018440,
-  "sha256": "7a02ce9a3c7e4be2329f591d32b81a90be7eb41bd113d1d1d3ca3118543cfcaa",
-  "notesId": "Versi pertama",
-  "notesEn": "First version"
+  "size": 95027000,
+  "sha256": "136a0c64e078ff66944156d1898b6191d0a76239eb7d1501f9fe26cd8099fffd",
+  "notesId": "Kunci lirik mengambang, Mode Game (notch tersembunyi saat bermain), lirik adaptif, screen saver musik lewat Windows, banner berulang lebih mulus, dan susunan layar Max tersinkron dengan Mac yang mendukung.",
+  "notesEn": "Floating lyrics lock, Game Mode (notch hides while you play), adaptive lyrics, music screen saver through Windows, smoother banner loop, and Max screen arrangement sync with supporting Mac versions."
 }
