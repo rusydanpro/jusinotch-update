@@ -1,9 +1,9 @@
 {
-  "build": 10,
+  "build": 11,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95027000,
-  "sha256": "136a0c64e078ff66944156d1898b6191d0a76239eb7d1501f9fe26cd8099fffd",
-  "notesId": "Kunci lirik mengambang, Mode Game (notch tersembunyi saat bermain), lirik adaptif, screen saver musik lewat Windows, banner berulang lebih mulus, dan susunan layar Max tersinkron dengan Mac yang mendukung.",
-  "notesEn": "Floating lyrics lock, Game Mode (notch hides while you play), adaptive lyrics, music screen saver through Windows, smoother banner loop, and Max screen arrangement sync with supporting Mac versions."
+  "size": 95046809,
+  "sha256": "781232c5d24749faa579cf9f343a37c072a0868d197dd5a129edbee43c8bd9df",
+  "notesId": "Lirik mengambang bisa jadi sumber streaming (OBS). Bayar online dan paket Max untuk 2 perangkat.",
+  "notesEn": "Floating lyrics can be a streaming source (OBS). Online payment and Max plan for 2 devices."
 }
