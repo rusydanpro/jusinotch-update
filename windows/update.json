@@ -1,9 +1,9 @@
 {
-  "build": 11,
+  "build": 12,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95046809,
-  "sha256": "781232c5d24749faa579cf9f343a37c072a0868d197dd5a129edbee43c8bd9df",
-  "notesId": "Lirik mengambang bisa jadi sumber streaming (OBS). Bayar online dan paket Max untuk 2 perangkat.",
-  "notesEn": "Floating lyrics can be a streaming source (OBS). Online payment and Max plan for 2 devices."
+  "size": 95024964,
+  "sha256": "3e1b5cce4182de46b57e5566612c7f8e9dbd1d57dfb09e6aa99da95825a40927",
+  "notesId": "Lirik streaming kini tertangkap di TikTok Studio, OBS, dan lainnya (jendela polos, latar hitam atau hijau).",
+  "notesEn": "Streaming lyrics now captured in TikTok Studio, OBS and others (plain window, black or green background)."
 }
