@@ -1,9 +1,9 @@
 {
-  "build": 12,
+  "build": 13,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95024964,
-  "sha256": "3e1b5cce4182de46b57e5566612c7f8e9dbd1d57dfb09e6aa99da95825a40927",
-  "notesId": "Lirik streaming kini tertangkap di TikTok Studio, OBS, dan lainnya (jendela polos, latar hitam atau hijau).",
-  "notesEn": "Streaming lyrics now captured in TikTok Studio, OBS and others (plain window, black or green background)."
+  "size": 95048163,
+  "sha256": "5297158b0209b678859b86b266dcfe0c046afec8a878735064542259125b388d",
+  "notesId": "Lirik mengambang lebih ringan, layar siaga menyesuaikan ukuran layar, mode lirik untuk streaming memakai jendela polos, dan Max mulai bisa menerima sambungan (Terima sambungan, mati secara bawaan; masih percobaan).",
+  "notesEn": "Lighter floating lyrics, the screen saver fits the screen size, streaming lyrics use a plain window, and Max can now accept connections (Accept connections, off by default; experimental)."
 }
