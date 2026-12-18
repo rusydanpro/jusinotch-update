@@ -1,9 +1,9 @@
 {
-  "build": 13,
+  "build": 14,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95048163,
-  "sha256": "5297158b0209b678859b86b266dcfe0c046afec8a878735064542259125b388d",
-  "notesId": "Lirik mengambang lebih ringan, layar siaga menyesuaikan ukuran layar, mode lirik untuk streaming memakai jendela polos, dan Max mulai bisa menerima sambungan (Terima sambungan, mati secara bawaan; masih percobaan).",
-  "notesEn": "Lighter floating lyrics, the screen saver fits the screen size, streaming lyrics use a plain window, and Max can now accept connections (Accept connections, off by default; experimental)."
+  "size": 95051517,
+  "sha256": "b9ec474db7100e59f92f2f5f230ffa87b0ba6cc494c4e912a93e2cea12481e7a",
+  "notesId": "Pemeriksaan kursor notch lebih hemat daya saat notch tertutup dan kursor jauh dari tepi atas.",
+  "notesEn": "Notch cursor checks use less power while the notch is closed and the cursor is far from the top edge."
 }
