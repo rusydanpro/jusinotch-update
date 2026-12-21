@@ -1,9 +1,9 @@
 {
-  "build": 14,
+  "build": 15,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95051517,
-  "sha256": "b9ec474db7100e59f92f2f5f230ffa87b0ba6cc494c4e912a93e2cea12481e7a",
-  "notesId": "Pemeriksaan kursor notch lebih hemat daya saat notch tertutup dan kursor jauh dari tepi atas.",
-  "notesEn": "Notch cursor checks use less power while the notch is closed and the cursor is far from the top edge."
+  "size": 95072785,
+  "sha256": "1815c97ecda0362636eb60ff6edf8890fa3ec2799e4f30a292bc6157acf5b4ff",
+  "notesId": "Dock opsional di tepi bawah (mati secara bawaan; saat dinyalakan, taskbar Windows disembunyikan otomatis atas izinmu dan dikembalikan saat dimatikan). Widget Peluncur untuk aplikasi favorit. Slider volume, kecerahan, dan posisi lagu melentur saat ditarik melewati ujung. Tab notch ikon saja kecuali tab aktif. Layar musik tanpa lagu kini menampilkan jam besar dan petunjuk. Perpindahan sub-tab Alat lebih halus.",
+  "notesEn": "Optional dock at the bottom edge (off by default; when turned on, the Windows taskbar hides automatically with your permission and is restored when turned off). Launcher widget for favorite apps. Volume, brightness, and seek sliders stretch when pulled past the end. Notch tabs are icon-only except the active one. The music screen with no song now shows a large clock and a hint. Smoother switching between Tools sub-tabs."
 }
