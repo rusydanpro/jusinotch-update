@@ -1,9 +1,9 @@
 {
-  "build": 17,
+  "build": 18,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95032533,
-  "sha256": "80eadd7a0ac04e8768e846d7a217588046fdc60ce711dca5a7a3636661c0c833",
-  "notesId": "Dock ala Mac: aplikasi berjalan dengan titik penanda, ikon tajam yang membesar saat kursor lewat. Saat dock dinyalakan (dari tray atau tab Sakelar \u003E JusiDock, dengan izin) taskbar bawaan Windows dinonaktifkan dan dikembalikan saat dimatikan. Menu bar atas (aplikasi di depan, baterai, tanggal dan jam, ikon menu JusiNotch) menyala bawaan. Pencarian cepat Ctrl\u002BAlt\u002BSpace untuk aplikasi dan hitung cepat. Dock mati secara bawaan.",
-  "notesEn": "Mac-style dock: running apps with indicator dots and sharp icons that grow near the cursor. When the dock is turned on (from the tray or Switches \u003E JusiDock, with your permission) the built-in Windows taskbar is turned off and restored when you turn it off. Top menu bar (front app, battery, date and time, JusiNotch menu icon) is on by default. Quick search with Ctrl\u002BAlt\u002BSpace for apps and quick calculations. The dock is off by default."
+  "size": 95066202,
+  "sha256": "8931b193196db21b3681011aded0a71f71ce0f34797d3c5c3103bd17c3e7c83c",
+  "notesId": "Menu bar atas ala Mac: tombol menu sistem (Tentang PC, Pengaturan, Control Panel, Paksa Keluar, Tidur, Mulai Ulang, Matikan, Kunci Layar, Keluar Akun), menu aplikasi di depan (sembunyikan, tutup jendela, keluar, tampilkan di folder), serta ikon Cari, Pusat Kontrol, dan Notifikasi. Bar tetap ada saat Explorer dimulai ulang atau resolusi berubah, dan hanya hilang saat game berjalan.",
+  "notesEn": "Mac-style top menu bar: system menu button (About This PC, Settings, Control Panel, Force Quit, Sleep, Restart, Shut Down, Lock Screen, Log Out), front-app menu (hide, close window, quit, show in folder), plus Search, Control Center and Notifications icons. The bar stays when Explorer restarts or the resolution changes, and hides only while a game is running."
 }
