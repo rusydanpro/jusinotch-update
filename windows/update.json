@@ -1,9 +1,0 @@
-{
-  "build": 19,
-  "version": "1.0",
-  "file": "JusiNotch-Setup.exe",
-  "size": 95067558,
-  "sha256": "018895a36d31111a15a7c300e016c7aafa131ba9d543ff4948d2896f33f1b0fb",
-  "notesId": "Dock dan menu bar kini dijaga tetap menyala: diperiksa ulang beberapa kali setelah login (saat Explorer belum siap), serta setelah buka kunci layar atau bangun dari tidur, sesuai pilihan aktif atau tidaknya. Menu sistem di menu bar diperbaiki agar terbuka dan tidak menutup sendiri.",
-  "notesEn": "Dock and menu bar are now kept alive: re-checked several times after sign-in (while Explorer is still starting) and after unlocking or waking from sleep, following your on/off choice. The menu bar system menu is fixed so it opens and no longer closes by itself."
-}
