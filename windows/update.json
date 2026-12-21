@@ -1,9 +1,9 @@
 {
-  "build": 15,
+  "build": 17,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95072785,
-  "sha256": "1815c97ecda0362636eb60ff6edf8890fa3ec2799e4f30a292bc6157acf5b4ff",
-  "notesId": "Dock opsional di tepi bawah (mati secara bawaan; saat dinyalakan, taskbar Windows disembunyikan otomatis atas izinmu dan dikembalikan saat dimatikan). Widget Peluncur untuk aplikasi favorit. Slider volume, kecerahan, dan posisi lagu melentur saat ditarik melewati ujung. Tab notch ikon saja kecuali tab aktif. Layar musik tanpa lagu kini menampilkan jam besar dan petunjuk. Perpindahan sub-tab Alat lebih halus.",
-  "notesEn": "Optional dock at the bottom edge (off by default; when turned on, the Windows taskbar hides automatically with your permission and is restored when turned off). Launcher widget for favorite apps. Volume, brightness, and seek sliders stretch when pulled past the end. Notch tabs are icon-only except the active one. The music screen with no song now shows a large clock and a hint. Smoother switching between Tools sub-tabs."
+  "size": 95032533,
+  "sha256": "80eadd7a0ac04e8768e846d7a217588046fdc60ce711dca5a7a3636661c0c833",
+  "notesId": "Dock ala Mac: aplikasi berjalan dengan titik penanda, ikon tajam yang membesar saat kursor lewat. Saat dock dinyalakan (dari tray atau tab Sakelar \u003E JusiDock, dengan izin) taskbar bawaan Windows dinonaktifkan dan dikembalikan saat dimatikan. Menu bar atas (aplikasi di depan, baterai, tanggal dan jam, ikon menu JusiNotch) menyala bawaan. Pencarian cepat Ctrl\u002BAlt\u002BSpace untuk aplikasi dan hitung cepat. Dock mati secara bawaan.",
+  "notesEn": "Mac-style dock: running apps with indicator dots and sharp icons that grow near the cursor. When the dock is turned on (from the tray or Switches \u003E JusiDock, with your permission) the built-in Windows taskbar is turned off and restored when you turn it off. Top menu bar (front app, battery, date and time, JusiNotch menu icon) is on by default. Quick search with Ctrl\u002BAlt\u002BSpace for apps and quick calculations. The dock is off by default."
 }
