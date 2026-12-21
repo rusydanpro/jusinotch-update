@@ -1,9 +1,9 @@
 {
-  "build": 18,
+  "build": 19,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95066202,
-  "sha256": "8931b193196db21b3681011aded0a71f71ce0f34797d3c5c3103bd17c3e7c83c",
-  "notesId": "Menu bar atas ala Mac: tombol menu sistem (Tentang PC, Pengaturan, Control Panel, Paksa Keluar, Tidur, Mulai Ulang, Matikan, Kunci Layar, Keluar Akun), menu aplikasi di depan (sembunyikan, tutup jendela, keluar, tampilkan di folder), serta ikon Cari, Pusat Kontrol, dan Notifikasi. Bar tetap ada saat Explorer dimulai ulang atau resolusi berubah, dan hanya hilang saat game berjalan.",
-  "notesEn": "Mac-style top menu bar: system menu button (About This PC, Settings, Control Panel, Force Quit, Sleep, Restart, Shut Down, Lock Screen, Log Out), front-app menu (hide, close window, quit, show in folder), plus Search, Control Center and Notifications icons. The bar stays when Explorer restarts or the resolution changes, and hides only while a game is running."
+  "size": 95067558,
+  "sha256": "018895a36d31111a15a7c300e016c7aafa131ba9d543ff4948d2896f33f1b0fb",
+  "notesId": "Dock dan menu bar kini dijaga tetap menyala: diperiksa ulang beberapa kali setelah login (saat Explorer belum siap), serta setelah buka kunci layar atau bangun dari tidur, sesuai pilihan aktif atau tidaknya. Menu sistem di menu bar diperbaiki agar terbuka dan tidak menutup sendiri.",
+  "notesEn": "Dock and menu bar are now kept alive: re-checked several times after sign-in (while Explorer is still starting) and after unlocking or waking from sleep, following your on/off choice. The menu bar system menu is fixed so it opens and no longer closes by itself."
 }
