@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.4</title>
-            <pubDate>Mon, 21 Dec 2026 23:24:07 +0700</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <title>1.0.5</title>
+            <pubDate>Tue, 22 Dec 2026 12:46:52 +0700</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Tab Aplikasi di halaman Alat, slider lentur, Beranda muncul berurutan, jam besar di screen saver, menu Hapus latar dan Jadikan ZIP di Tray, tab notch hanya ikon kecuali yang aktif, transisi tab Alat lebih halus.
+            <description sparkle:format="markdown"><![CDATA[Baru di paket Max: kontrol Mac dari HP lewat QR di Wi-Fi yang sama (buka aplikasi, kirim dan ambil berkas, lihat layar, mouse dan keyboard). Tab dirapikan: Studio dan Perangkat di atas, riwayat salinan jadi tombol kecil di Tangkap. Halaman Bersih menampilkan CPU, GPU, dan kipas. Animasi lebih halus.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.4/JusiNotch-1.0.4-update.zip" length="9148194" type="application/octet-stream" sparkle:edSignature="wd5xJlVRPaYV0W8ADpldrDzD3cg/MI9fBxpH0tTho1+va8otnQBzXq5XtjejCzkX2eEWYv+rKD6jwhIzfYe+BQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.5/JusiNotch-1.0.5-update.zip" length="9349978" type="application/octet-stream" sparkle:edSignature="2wwV4oeyKdbSVgSUs+dNUfURGOaj0FoFg+2cDXQ1m0WcERghRbOw+aF9iA7Gsu6e+R3Hgfg+MSqNnOYka5WOCw=="/>
         </item>
     </channel>
 </rss>
