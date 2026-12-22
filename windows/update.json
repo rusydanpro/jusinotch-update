@@ -1,9 +1,9 @@
 {
-  "build": 22,
+  "build": 23,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95145939,
-  "sha256": "b7272a333003ff5d1d438ad84846229764e24cc165ba8e1a78a52fbb3a3d777a",
-  "notesId": "Dock dan menu bar menyingkir saat jendela dimaksimalkan, dock bisa tetap tampil, menu File sampai Help di beranda, menu bar polos, pencarian aplikasi lebih lengkap, Pusat Kontrol lebih rapi, Kontrol dari HP lebih halus.",
-  "notesEn": "Dock and menu bar step aside for maximized windows, dock can stay visible, File to Help menus on the desktop, clear menu bar, more complete app search, tidier Control Center, smoother phone control."
+  "size": 95146105,
+  "sha256": "91588205e0b610ba168d391ded200250d2f54cfe65796e9988ab941521d4a0fe",
+  "notesId": "Kontrol dari HP lebih ringan: saat HP lambat, komputer tidak lagi mengolah gambar layar yang tidak terkirim.",
+  "notesEn": "Lighter phone control: the computer no longer processes screen frames a slow phone cannot receive."
 }
