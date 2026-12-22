@@ -1,9 +1,9 @@
 {
-  "build": 23,
+  "build": 24,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95146105,
-  "sha256": "91588205e0b610ba168d391ded200250d2f54cfe65796e9988ab941521d4a0fe",
-  "notesId": "Kontrol dari HP lebih ringan: saat HP lambat, komputer tidak lagi mengolah gambar layar yang tidak terkirim.",
-  "notesEn": "Lighter phone control: the computer no longer processes screen frames a slow phone cannot receive."
+  "size": 95141741,
+  "sha256": "54fe0daa8d143c75b4335bc5c230fa887923004279c75afb587acadbe40719cb",
+  "notesId": "Pengaman: bila tampilan JusiNotch mati, aplikasi menyala ulang sendiri dan taskbar tidak tertinggal tersembunyi.",
+  "notesEn": "Safety net: if JusiNotch stops drawing, it restarts itself so the taskbar is not left hidden."
 }
