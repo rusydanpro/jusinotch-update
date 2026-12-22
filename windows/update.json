@@ -1,9 +1,9 @@
 {
-  "build": 21,
+  "build": 22,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95123268,
-  "sha256": "00dd4e0981d96837838855d4c59e1b73a2032814030f57c2facf15f2b22b0b40",
-  "notesId": "Tab baru, Kontrol dari HP (Max) dengan trackpad dan keyboard, tampilan kaca pada dock, menu bar, dan Pusat Kontrol, serta notch selalu di depan menu bar",
-  "notesEn": "New tabs, Phone control (Max) with trackpad and keyboard, glass look for dock, menu bar and Control Center, and the notch now stays above the menu bar"
+  "size": 95145939,
+  "sha256": "b7272a333003ff5d1d438ad84846229764e24cc165ba8e1a78a52fbb3a3d777a",
+  "notesId": "Dock dan menu bar menyingkir saat jendela dimaksimalkan, dock bisa tetap tampil, menu File sampai Help di beranda, menu bar polos, pencarian aplikasi lebih lengkap, Pusat Kontrol lebih rapi, Kontrol dari HP lebih halus.",
+  "notesEn": "Dock and menu bar step aside for maximized windows, dock can stay visible, File to Help menus on the desktop, clear menu bar, more complete app search, tidier Control Center, smoother phone control."
 }
