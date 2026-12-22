@@ -1,9 +1,9 @@
 {
-  "build": 24,
+  "build": 25,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95141741,
-  "sha256": "54fe0daa8d143c75b4335bc5c230fa887923004279c75afb587acadbe40719cb",
-  "notesId": "Pengaman: bila tampilan JusiNotch mati, aplikasi menyala ulang sendiri dan taskbar tidak tertinggal tersembunyi.",
-  "notesEn": "Safety net: if JusiNotch stops drawing, it restarts itself so the taskbar is not left hidden."
+  "size": 95139179,
+  "sha256": "b736bfea31a63689cc706f8455528d56e98b0f72b77b9d3091dc57f9587b6372",
+  "notesId": "Memperbaiki JusiNotch yang bisa mendadak hilang bersama taskbar karena memori habis, dan mengurangi tersendat saat main game, memakai mikrofon, atau menyalin gambar besar",
+  "notesEn": "Fixes JusiNotch suddenly disappearing with the taskbar due to memory exhaustion, and reduces stutter while gaming, using the microphone, or copying large images"
 }
