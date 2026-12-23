@@ -1,9 +1,9 @@
 {
-  "build": 28,
+  "build": 29,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112796537,
-  "sha256": "5e0ab6c333df82ce028a4b66f8d73706e22298b9d0f8450d8f560f8db03b2436",
-  "notesId": "Pusat Kontrol tanpa latar hitam: tinggal kapsul kaca yang berdiri sendiri.",
-  "notesEn": "Control Center no longer has a dark backing plate: only the separate glass capsules."
+  "size": 112822395,
+  "sha256": "614976b06b20ed4fc06c36f1d988182494894380f042585b2865926566359c61",
+  "notesId": "Indikator baterai dan timer di notch tidak lagi menimpa tab Bersih dan Sakelar.",
+  "notesEn": "Battery and timer indicators in the notch no longer overlap the Clean and Switch tabs."
 }
