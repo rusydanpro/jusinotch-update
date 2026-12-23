@@ -1,9 +1,9 @@
 {
-  "build": 27,
+  "build": 28,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112820240,
-  "sha256": "023b49ec18c371014a13ead725c61eb4317ea3e3bab5b049a4dae23834714bb5",
-  "notesId": "Pratinjau jendela dan klik kanan lengkap di dock; panel muncul tanpa kedip; taskbar lebih cepat disembunyikan; perbaikan screen saver musik.",
-  "notesEn": "Window previews and a full right-click menu in the dock; panels open without flicker; taskbar is hidden again much faster; music screen saver fixes."
+  "size": 112796537,
+  "sha256": "5e0ab6c333df82ce028a4b66f8d73706e22298b9d0f8450d8f560f8db03b2436",
+  "notesId": "Pusat Kontrol tanpa latar hitam: tinggal kapsul kaca yang berdiri sendiri.",
+  "notesEn": "Control Center no longer has a dark backing plate: only the separate glass capsules."
 }
