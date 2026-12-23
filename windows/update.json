@@ -1,9 +1,9 @@
 {
-  "build": 26,
+  "build": 27,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112815518,
-  "sha256": "06dd0f81f8da808305c950a0480dfc8a8bdaf8329676b9acdb31a2851b70047a",
-  "notesId": "Menu bar dengan Wi-Fi, baterai, dan ikon tray; widget desktop rapi yang bisa diganti; panel notifikasi; jendela Tampilan; start lebih cepat; lirik screen saver memudar halus.",
-  "notesEn": "Menu bar with Wi-Fi, battery and tray icons; tidy, swappable desktop widgets; notification panel; Appearance window; faster startup; smoother screen saver lyrics."
+  "size": 112820240,
+  "sha256": "023b49ec18c371014a13ead725c61eb4317ea3e3bab5b049a4dae23834714bb5",
+  "notesId": "Pratinjau jendela dan klik kanan lengkap di dock; panel muncul tanpa kedip; taskbar lebih cepat disembunyikan; perbaikan screen saver musik.",
+  "notesEn": "Window previews and a full right-click menu in the dock; panels open without flicker; taskbar is hidden again much faster; music screen saver fixes."
 }
