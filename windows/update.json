@@ -1,9 +1,9 @@
 {
-  "build": 25,
+  "build": 26,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 95139179,
-  "sha256": "b736bfea31a63689cc706f8455528d56e98b0f72b77b9d3091dc57f9587b6372",
-  "notesId": "Memperbaiki JusiNotch yang bisa mendadak hilang bersama taskbar karena memori habis, dan mengurangi tersendat saat main game, memakai mikrofon, atau menyalin gambar besar",
-  "notesEn": "Fixes JusiNotch suddenly disappearing with the taskbar due to memory exhaustion, and reduces stutter while gaming, using the microphone, or copying large images"
+  "size": 112815518,
+  "sha256": "06dd0f81f8da808305c950a0480dfc8a8bdaf8329676b9acdb31a2851b70047a",
+  "notesId": "Menu bar dengan Wi-Fi, baterai, dan ikon tray; widget desktop rapi yang bisa diganti; panel notifikasi; jendela Tampilan; start lebih cepat; lirik screen saver memudar halus.",
+  "notesEn": "Menu bar with Wi-Fi, battery and tray icons; tidy, swappable desktop widgets; notification panel; Appearance window; faster startup; smoother screen saver lyrics."
 }
