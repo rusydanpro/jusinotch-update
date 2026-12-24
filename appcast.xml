@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.7</title>
-            <pubDate>Tue, 22 Dec 2026 13:58:18 +0700</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+            <title>1.0.8</title>
+            <pubDate>Thu, 24 Dec 2026 14:01:33 +0700</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Perbaikan Kontrol dari HP: keyboard di tab Mouse sekarang bisa dibuka, gerak kursor dan gulir lebih halus. Pindai ulang QR setelah memperbarui.
+            <description sparkle:format="markdown"><![CDATA[JusiNotch sekarang bernama Tholox, dengan logo baru. Lisensi dan pengaturanmu tetap. Gaya lirik kini bernama Mengalir dan Tumpuk. Tampilan dirapikan dan memori dilepas setelah panel ditutup.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.7/JusiNotch-1.0.7-update.zip" length="9364096" type="application/octet-stream" sparkle:edSignature="MuoA5mXJBs2+Asu7yhd+cpKCrTo3Mt0cETqLBzq/zfGq8fab7igWDZ0rGigCoi6uXqphoGHFAiMyLvxYVbyoDA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.8/JusiNotch-1.0.8-update.zip" length="8896013" type="application/octet-stream" sparkle:edSignature="CCFbTqlOlQBVnXqBHu2qlueXKZ1N4mPoPSEeo3yeCB6/J3rdiVEwFI9TGMCZuEKNNmN1seoyE16B09CiF8GbDA=="/>
         </item>
     </channel>
 </rss>
