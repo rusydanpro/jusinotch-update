@@ -1,9 +1,9 @@
 {
-  "build": 33,
+  "build": 34,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112858833,
-  "sha256": "8b42a6679836f1da82828b47df5251b055259b53e2fef81ec301e5a31316256f",
-  "notesId": "Masa coba 3 hari sekarang membuka semua fitur, termasuk Max: kursor bersama antar komputer dan kontrol dari HP.",
-  "notesEn": "The 3-day trial now opens every feature, including Max: shared cursor between computers and phone control."
+  "size": 63048092,
+  "sha256": "9a8cfebbc87acfe06b9a508648e448e203306036e6f19b26bb31e67706d2e8fe",
+  "notesId": "Baru: Stage Manager (Ctrl\u002BAlt\u002BS). Tulisan lebih rapi di semua skala layar, dock tidak lagi berubah warna sendiri, dan ukuran unduhan jauh lebih kecil.",
+  "notesEn": "New: Stage Manager (Ctrl\u002BAlt\u002BS). Sharper text at every display scale, the dock no longer picks up stray colors, and a much smaller download."
 }
