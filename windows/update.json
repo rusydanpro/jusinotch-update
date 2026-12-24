@@ -1,9 +1,9 @@
 {
-  "build": 30,
+  "build": 31,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112810026,
-  "sha256": "2e78b39178d0de98ff5773b3ae76002a116a516077e8adf90dc98d8f2fc09140",
-  "notesId": "JusiNotch kini bernama Tholox, dengan logo baru. Tab Sakelar lebih mudah dibaca dan kaca lebih halus. Lisensi dan pengaturan tetap.",
-  "notesEn": "JusiNotch is now Tholox, with a new logo. The Switches tab is easier to read and the glass looks finer. Your license and settings stay the same."
+  "size": 112789542,
+  "sha256": "48085cc38137917dddaf735fee6cfc51204703afdf8e46c0be5f75e1c3f5aa0c",
+  "notesId": "Pembesaran dock lebih rapi: rangkanya tetap, hanya ikonnya yang membesar ke atas.",
+  "notesEn": "Cleaner dock magnification: the frame stays put and only the icons grow upward."
 }
