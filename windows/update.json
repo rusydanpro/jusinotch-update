@@ -1,9 +1,9 @@
 {
-  "build": 29,
+  "build": 30,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112822395,
-  "sha256": "614976b06b20ed4fc06c36f1d988182494894380f042585b2865926566359c61",
-  "notesId": "Indikator baterai dan timer di notch tidak lagi menimpa tab Bersih dan Sakelar.",
-  "notesEn": "Battery and timer indicators in the notch no longer overlap the Clean and Switch tabs."
+  "size": 112810026,
+  "sha256": "2e78b39178d0de98ff5773b3ae76002a116a516077e8adf90dc98d8f2fc09140",
+  "notesId": "JusiNotch kini bernama Tholox, dengan logo baru. Tab Sakelar lebih mudah dibaca dan kaca lebih halus. Lisensi dan pengaturan tetap.",
+  "notesEn": "JusiNotch is now Tholox, with a new logo. The Switches tab is easier to read and the glass looks finer. Your license and settings stay the same."
 }
