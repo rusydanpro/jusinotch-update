@@ -1,9 +1,9 @@
 {
-  "build": 34,
+  "build": 35,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63048092,
-  "sha256": "9a8cfebbc87acfe06b9a508648e448e203306036e6f19b26bb31e67706d2e8fe",
-  "notesId": "Baru: Stage Manager (Ctrl\u002BAlt\u002BS). Tulisan lebih rapi di semua skala layar, dock tidak lagi berubah warna sendiri, dan ukuran unduhan jauh lebih kecil.",
-  "notesEn": "New: Stage Manager (Ctrl\u002BAlt\u002BS). Sharper text at every display scale, the dock no longer picks up stray colors, and a much smaller download."
+  "size": 63078776,
+  "sha256": "7b8062243a0496dabd5f172f4138a55b216149cb612804f2f0d568f5d6b0d77c",
+  "notesId": "Menu bar dan dock sekarang menyingkir saat game berjalan windowed fullscreen, dan logo aplikasi yang kecil tampil penuh di dock.",
+  "notesEn": "The menu bar and dock now step aside for games in windowed fullscreen, and apps with small icons show at full size in the dock."
 }
