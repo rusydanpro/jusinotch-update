@@ -3,14 +3,14 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.8</title>
-            <pubDate>Thu, 24 Dec 2026 14:01:33 +0700</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+            <title>1.0.9</title>
+            <pubDate>Thu, 24 Dec 2026 20:38:12 +0700</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[JusiNotch sekarang bernama Tholox, dengan logo baru. Lisensi dan pengaturanmu tetap. Gaya lirik kini bernama Mengalir dan Tumpuk. Tampilan dirapikan dan memori dilepas setelah panel ditutup.
+            <description sparkle:format="markdown"><![CDATA[Masa coba 3 hari kini membuka semua fitur, termasuk Max: kursor bersama antar komputer dan kontrol dari HP. Paket Basic dan Plus tidak berubah.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.8/JusiNotch-1.0.8-update.zip" length="8896013" type="application/octet-stream" sparkle:edSignature="CCFbTqlOlQBVnXqBHu2qlueXKZ1N4mPoPSEeo3yeCB6/J3rdiVEwFI9TGMCZuEKNNmN1seoyE16B09CiF8GbDA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.9/JusiNotch-1.0.9-update.zip" length="8895490" type="application/octet-stream" sparkle:edSignature="EcsL6zBAxPOC3sg8L1+1ayrgau0NsKwb87YBYRVFOIad4yooH66PFQuWTdv3iCVkh2wPdIWdFjM7ehYhRXkkCQ=="/>
         </item>
     </channel>
 </rss>
