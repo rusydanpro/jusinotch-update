@@ -1,9 +1,9 @@
 {
-  "build": 31,
+  "build": 32,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 112789542,
-  "sha256": "48085cc38137917dddaf735fee6cfc51204703afdf8e46c0be5f75e1c3f5aa0c",
-  "notesId": "Pembesaran dock lebih rapi: rangkanya tetap, hanya ikonnya yang membesar ke atas.",
-  "notesEn": "Cleaner dock magnification: the frame stays put and only the icons grow upward."
+  "size": 112835687,
+  "sha256": "4be39da78348753bd73b807f18f474454d676d71b5032fb175aaf400a774b281",
+  "notesId": "Menu klik kanan kini berkaca, kepekatan kaca bisa diatur dari tray dan notch, satu tombol Thobar untuk dock dan menu bar, jalankan aplikasi sebagai administrator, dan widget lebih mudah diatur.",
+  "notesEn": "Glass right-click menus, adjustable glass opacity from the tray and the notch, one Thobar button for the dock and menu bar, run apps as administrator, and more flexible widgets."
 }
