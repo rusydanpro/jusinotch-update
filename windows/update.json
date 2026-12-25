@@ -1,9 +1,9 @@
 {
-  "build": 39,
+  "build": 40,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63234938,
-  "sha256": "4649b78934f068cb087a9e20042ed1213b77080fe150d50ed0edc52a8231dde5",
-  "notesId": "Tombol Live baru di tab Sakelar: lirik mengambang sekarang bisa ditangkap OBS dan TikTok LIVE Studio, dengan latar hitam atau hijau.",
-  "notesEn": "New Live button in the Switches tab: floating lyrics can now be captured by OBS and TikTok LIVE Studio, on a black or green background."
+  "size": 63239441,
+  "sha256": "3a88a0e3af5116f4f95e758cb8c769823226c20d25ac62392ced3b955c41eb4d",
+  "notesId": "Lirik untuk siaran langsung sekarang bisa melayang tanpa latar: pilih Live: link di tab Sakelar, lalu tempel tautannya di sumber Link TikTok LIVE Studio atau Browser OBS.",
+  "notesEn": "Lyrics for live streaming can now float with no background: choose Live: link in the Switches tab, then paste the link in a TikTok LIVE Studio Link source or an OBS Browser source."
 }
