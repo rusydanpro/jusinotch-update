@@ -1,9 +1,9 @@
 {
-  "build": 36,
+  "build": 37,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63085538,
-  "sha256": "ad47cbde89fd02d6db9471b260aabb80973cff07cb56f5c2fcf2c23d66ddd01e",
-  "notesId": "Bayar dalam dolar sekarang tersedia untuk pembeli di luar Indonesia, dengan langganan yang bisa dibatalkan kapan saja. Max kini bisa dibeli untuk 1 perangkat atau 2 perangkat.",
-  "notesEn": "Buyers outside Indonesia can now pay in US dollars, with subscriptions you can cancel anytime. Max is now available for 1 device or 2 devices."
+  "size": 63086332,
+  "sha256": "286a5744126f92c68ca971758544fab3b283d251046e7e7c6a066f7578219a12",
+  "notesId": "Ukuran tampilan bisa diatur dari 80% sampai 150%, pembesaran ikon dock bisa dimatikan, dan ikon di menu bar tidak lagi tertutup notch. Screen saver musik jauh lebih ringan saat lagu dijeda.",
+  "notesEn": "Adjust the display size from 80% to 150%, turn dock magnification on or off, and menu bar icons no longer hide behind the notch. The music screen saver is much lighter while a song is paused."
 }
