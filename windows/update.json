@@ -1,9 +1,9 @@
 {
-  "build": 38,
+  "build": 39,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63240925,
-  "sha256": "966d00393e14534817823f256d18616e2029d24ac5cc872da91a61e966f5ec48",
-  "notesId": "Pencarian langsung menampilkan semua aplikasi, widget baru seperti cuaca, baterai, dan jam dunia untuk desktop dan dock, serta penggeser suara dan kecerahan yang lebih mudah digeser. Widget tidak lagi menimpa jendela setelah screen saver.",
-  "notesEn": "Search now opens with all your apps, new widgets such as weather, battery and world clock for the desktop and dock, and volume and brightness sliders that are easier to drag. Widgets no longer cover windows after the screen saver."
+  "size": 63234938,
+  "sha256": "4649b78934f068cb087a9e20042ed1213b77080fe150d50ed0edc52a8231dde5",
+  "notesId": "Tombol Live baru di tab Sakelar: lirik mengambang sekarang bisa ditangkap OBS dan TikTok LIVE Studio, dengan latar hitam atau hijau.",
+  "notesEn": "New Live button in the Switches tab: floating lyrics can now be captured by OBS and TikTok LIVE Studio, on a black or green background."
 }
