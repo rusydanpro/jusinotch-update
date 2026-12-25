@@ -1,9 +1,9 @@
 {
-  "build": 35,
+  "build": 36,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63078776,
-  "sha256": "7b8062243a0496dabd5f172f4138a55b216149cb612804f2f0d568f5d6b0d77c",
-  "notesId": "Menu bar dan dock sekarang menyingkir saat game berjalan windowed fullscreen, dan logo aplikasi yang kecil tampil penuh di dock.",
-  "notesEn": "The menu bar and dock now step aside for games in windowed fullscreen, and apps with small icons show at full size in the dock."
+  "size": 63085538,
+  "sha256": "ad47cbde89fd02d6db9471b260aabb80973cff07cb56f5c2fcf2c23d66ddd01e",
+  "notesId": "Bayar dalam dolar sekarang tersedia untuk pembeli di luar Indonesia, dengan langganan yang bisa dibatalkan kapan saja. Max kini bisa dibeli untuk 1 perangkat atau 2 perangkat.",
+  "notesEn": "Buyers outside Indonesia can now pay in US dollars, with subscriptions you can cancel anytime. Max is now available for 1 device or 2 devices."
 }
