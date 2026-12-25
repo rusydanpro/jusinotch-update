@@ -1,9 +1,9 @@
 {
-  "build": 40,
+  "build": 41,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63239441,
-  "sha256": "3a88a0e3af5116f4f95e758cb8c769823226c20d25ac62392ced3b955c41eb4d",
-  "notesId": "Lirik untuk siaran langsung sekarang bisa melayang tanpa latar: pilih Live: link di tab Sakelar, lalu tempel tautannya di sumber Link TikTok LIVE Studio atau Browser OBS.",
-  "notesEn": "Lyrics for live streaming can now float with no background: choose Live: link in the Switches tab, then paste the link in a TikTok LIVE Studio Link source or an OBS Browser source."
+  "size": 63342907,
+  "sha256": "7b74d1b3224ce944382fdfe57b9b13230b3a10b436e42e03e0f79de167ae9af6",
+  "notesId": "Studio Plus kini mudah: pilih tujuannya, lalu selesai. Ada fitur baru pas untuk medsos, tanda air, dan kunci PDF. Tetap Nyala menjaga PC tidak tidur dan meredupkan layar saat ditinggal. Juga galeri widget, ikon desktop yang rapi, dan perbaikan dock.",
+  "notesEn": "Studio Plus is now simple: pick a goal and you\u0027re done. New: fit for social media, watermarks, and PDF locking. Keep Awake stops your PC from sleeping and dims the screen when you step away. Also a widget gallery, tidy desktop icons, and dock fixes."
 }
