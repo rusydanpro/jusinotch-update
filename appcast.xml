@@ -3,14 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.10</title>
-            <pubDate>Thu, 24 Dec 2026 21:50:03 +0700</pubDate>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+            <title>1.0.11</title>
+            <pubDate>Fri, 25 Dec 2026 13:29:42 +0700</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Rapikan jendela kini lebih andal: jendela yang tidak bisa mengecil diberi ruang lebih, jendela layar penuh ikut ditata, dan tombol Semua merapikan juga jendela yang disimpan Stage Manager. Aplikasi juga lebih hemat daya dan ukurannya lebih kecil.
+            <description sparkle:format="markdown"><![CDATA[Pembeli di luar Indonesia kini bisa membayar dalam dolar AS lewat Paddle, dengan langganan 1 bulan, 6 bulan, atau 1 tahun yang diperpanjang otomatis dan bisa dibatalkan kapan saja, atau sekali bayar untuk selamanya. Harga Max sekarang untuk 1 perangkat; perangkat kedua cukup tambah 30%.
+
+Buyers outside Indonesia can now pay in US dollars through Paddle: 1-month, 6-month and 1-year subscriptions that renew automatically and can be cancelled any time, or a one-time lifetime purchase. Max is now priced for 1 device; add a second one for 30% more.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.10/JusiNotch-1.0.10-update.zip" length="8726764" type="application/octet-stream" sparkle:edSignature="HUSy7sbzBGvqIXnxhkX7tAcKr6tQiKop0Fb6XMIHJGf1iMYsfQSFyEt5dgKY3+p2R5bkOWdic+VLoIBcSl4mAQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.11/JusiNotch-1.0.11-update.zip" length="8771360" type="application/octet-stream" sparkle:edSignature="zMQCprL3T/CDW1N2x7VyBNypuuegks1V1RgWjYrmizSe00VMAcFXwQXQu5jdifLRDGh6NLzpzgfCQBjyJgySAA=="/>
         </item>
     </channel>
 </rss>
