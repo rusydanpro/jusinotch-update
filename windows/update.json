@@ -1,9 +1,9 @@
 {
-  "build": 37,
+  "build": 38,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 63086332,
-  "sha256": "286a5744126f92c68ca971758544fab3b283d251046e7e7c6a066f7578219a12",
-  "notesId": "Ukuran tampilan bisa diatur dari 80% sampai 150%, pembesaran ikon dock bisa dimatikan, dan ikon di menu bar tidak lagi tertutup notch. Screen saver musik jauh lebih ringan saat lagu dijeda.",
-  "notesEn": "Adjust the display size from 80% to 150%, turn dock magnification on or off, and menu bar icons no longer hide behind the notch. The music screen saver is much lighter while a song is paused."
+  "size": 63240925,
+  "sha256": "966d00393e14534817823f256d18616e2029d24ac5cc872da91a61e966f5ec48",
+  "notesId": "Pencarian langsung menampilkan semua aplikasi, widget baru seperti cuaca, baterai, dan jam dunia untuk desktop dan dock, serta penggeser suara dan kecerahan yang lebih mudah digeser. Widget tidak lagi menimpa jendela setelah screen saver.",
+  "notesEn": "Search now opens with all your apps, new widgets such as weather, battery and world clock for the desktop and dock, and volume and brightness sliders that are easier to drag. Widgets no longer cover windows after the screen saver."
 }
