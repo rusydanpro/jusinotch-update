@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.16</title>
-            <pubDate>Sat, 26 Dec 2026 23:55:45 +0700</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <title>1.0.17</title>
+            <pubDate>Sun, 27 Dec 2026 01:44:40 +0700</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: tugas kini bisa digulir, dihapus satu per satu, atau dibersihkan sekaligus yang sudah dicentang, dan bisa diurungkan selama 8 detik. Berkas di tray punya tanda x, dan berkas yang sudah dihapus atau dipindah keluar sendiri dari daftar. Kota di jam dunia bisa diganti dengan klik, hasil kalkulator bisa disalin dengan Enter, dan timer punya pilihan 1 sampai 90 menit.
+            <description sparkle:format="markdown"><![CDATA[Baru: pilih bentuk Notch atau Kapsul di tab Sakelar. Kapsul mengambang dengan semua sudut membulat, dan timer tampil di gelembung kecil saat musik diputar. Di Mac bernotch, Kapsul menyatu dengan notch aslinya. Ada juga dukungan awal untuk MacBook Pro dengan Dynamic Island: Tholox tampil di bawah menu bar dan bisa dibuka dengan sentuhan.
 
-New: reminders now scroll, can be deleted one by one or all completed at once, and can be undone for 8 seconds. Files in the tray have an x button, and files you have deleted or moved leave the list on their own. Click a world clock city to change it, press Return to copy a calculator result, and pick timers from 1 to 90 minutes.
+New: choose between the Notch and Capsule shapes in the Switches tab. The Capsule floats with every corner rounded, and the timer moves to a small bubble while music plays. On Macs with a notch, the Capsule blends into it. There is also early support for the MacBook Pro with Dynamic Island: Tholox sits below the menu bar and opens with a tap.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.16/JusiNotch-1.0.16-update.zip" length="10821508" type="application/octet-stream" sparkle:edSignature="0oNlJCW9mOCtCL70uRc6WCYdsCOsDLfxMJg+/wjbCvECZQcnX644C+SAvtsCediFd0s/W1KdNIX7lqpDRRIJBg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.17/JusiNotch-1.0.17-update.zip" length="10858656" type="application/octet-stream" sparkle:edSignature="dm71EwUcGnLm5tUH5n/VWBGGr/brAwbv63ZFyOYrNBjBZwlr1OVK4AawRifcRzr1pTCYEye9UBSV7B6HpQeWCQ=="/>
         </item>
     </channel>
 </rss>
