@@ -1,9 +1,9 @@
 {
-  "build": 44,
+  "build": 45,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64736183,
-  "sha256": "03eb6a711b15c9728f95e3829d455cb31c4bc783c779c1e342b3972d46305877",
-  "notesId": "Notch terbuka lebih mulus, terutama di PC yang lebih lambat. Notch tidak lagi menutup hanya karena kursor keluar sedikit, dan tetap terbuka saat kamu menggeser slider. Jendela pilih file kini muncul di depan dan bisa digeser.",
-  "notesEn": "The notch opens more smoothly, especially on slower PCs. It no longer closes when the pointer slips just outside, and stays open while you drag a slider. File picker windows now appear in front and can be moved."
+  "size": 64746629,
+  "sha256": "830502175840208c885d94fe82322da74a66aecdb26e1a525ee2b201b9193d3f",
+  "notesId": "Tugas yang sudah selesai kini mudah dihapus, sekaligus atau satu per satu, dan bisa dikembalikan. Riwayat salinan dan berkas di tray bisa dihapus satu per satu, kota jam dunia bisa diganti, dan catatan di notch selalu sama dengan yang di desktop.",
+  "notesEn": "Completed tasks are now easy to delete, all at once or one by one, and can be brought back. Clipboard items and tray files can be removed one by one, world clock cities can be changed, and notes in the notch always match the desktop."
 }
