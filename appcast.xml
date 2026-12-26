@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.11</title>
-            <pubDate>Fri, 25 Dec 2026 13:29:42 +0700</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+            <title>1.0.12</title>
+            <pubDate>Sat, 26 Dec 2026 07:45:26 +0700</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Pembeli di luar Indonesia kini bisa membayar dalam dolar AS lewat Paddle, dengan langganan 1 bulan, 6 bulan, atau 1 tahun yang diperpanjang otomatis dan bisa dibatalkan kapan saja, atau sekali bayar untuk selamanya. Harga Max sekarang untuk 1 perangkat; perangkat kedua cukup tambah 30%.
+            <description sparkle:format="markdown"><![CDATA[Thobar kini menyatu dengan Dock: gaya kaca, ukuran, dan gerakan keluar masuknya mengikuti Dock dan pengaturan Mac Anda. Ada widget Tholox di galeri widget Mac. Studio Plus lebih mudah: pilih tujuannya, sisanya dibantu. Baru: Tetap Nyala menjaga Mac tidak tidur, bisa juga saat laptop ditutup (perlu sandi Mac; berhenti sendiri saat baterai tinggal 5%).
 
-Buyers outside Indonesia can now pay in US dollars through Paddle: 1-month, 6-month and 1-year subscriptions that renew automatically and can be cancelled any time, or a one-time lifetime purchase. Max is now priced for 1 device; add a second one for 30% more.
+Thobar now blends in with the Dock: its glass, size and slide in and out follow the Dock and your Mac settings. Tholox widgets are available in the Mac widget gallery. Studio Plus is easier: pick a goal and it helps with the rest. New: Keep Awake stops your Mac from sleeping, even with the lid closed (needs your Mac password; stops by itself at 5% battery).
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.11/JusiNotch-1.0.11-update.zip" length="8771360" type="application/octet-stream" sparkle:edSignature="zMQCprL3T/CDW1N2x7VyBNypuuegks1V1RgWjYrmizSe00VMAcFXwQXQu5jdifLRDGh6NLzpzgfCQBjyJgySAA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.12/JusiNotch-1.0.12-update.zip" length="10017169" type="application/octet-stream" sparkle:edSignature="vdB0jlGJiFt9nkJ8YaFV6rIgisnK43PPHdDX08R83pDbpSeUGUYBK5bgjk1OHhRjNkyqVY3jCaAWNYkYseBACw=="/>
         </item>
     </channel>
 </rss>
