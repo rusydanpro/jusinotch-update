@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.14</title>
-            <pubDate>Sat, 26 Dec 2026 13:54:56 +0700</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+            <title>1.0.15</title>
+            <pubDate>Sat, 26 Dec 2026 23:02:31 +0700</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: subtitle langsung untuk suara apa pun di Mac, seperti YouTube, Zoom, dan film. Buka tab Sakelar, baris Lirik & Subtitle, lalu pilih Subtitle. Diproses di Mac tanpa menyimpan suara (perlu macOS 26 dan izin Perekaman Layar). Saat transkrip rapat berjalan dengan suara Mac, subtitle mengikutinya. Tombol putar dan jeda musik kini selalu sesuai ikonnya, widget Musik punya tombol kontrol, dan transkrip rapat lebih cepat mulai serta lebih hemat daya.
+            <description sparkle:format="markdown"><![CDATA[Perbaikan: Tholox tidak lagi berhenti mendadak saat notch dibuka. Jendela pilih file tidak tertutup notch lagi dan bisa digeser bebas. Notch tidak mudah menutup saat kursor keluar sedikit, dan tidak menutup sendiri selagi dipakai. Pindah tab lebih mulus.
 
-New: live subtitles for any sound on your Mac, such as YouTube, Zoom and films. Open the Switch tab, find Lyrics & Subtitles and pick Subtitles. Processed on your Mac without keeping audio (needs macOS 26 and Screen Recording access). While a meeting transcript is running with Mac audio, subtitles follow it. The music play and pause button now always does what its icon shows, the Music widget has playback controls, and meeting transcripts start faster and use less power.
+Fixes: Tholox no longer quits unexpectedly when the notch opens. File picker windows are no longer covered by the notch and can be moved freely. The notch stays open when the pointer slips out slightly, and no longer closes by itself while in use. Switching tabs is smoother.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.14/JusiNotch-1.0.14-update.zip" length="10741251" type="application/octet-stream" sparkle:edSignature="6OAvW0GnXLFf7t8QwrSLEtZLCn5csj5KztqrflIrv7JxRrAcYEylyYWlsxqboX0cLGw1+/Ohjbq8rxmvvNu1DA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.15/JusiNotch-1.0.15-update.zip" length="10759976" type="application/octet-stream" sparkle:edSignature="+WiJOmHmBcT1OuxI4NIs2PzANl1D9JURnzcvgEUU/86dIPGUxUBPFxHBtWquv0gSbESnB2t0iKM+V7xu9PwaBg=="/>
         </item>
     </channel>
 </rss>
