@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.12</title>
-            <pubDate>Sat, 26 Dec 2026 07:45:26 +0700</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+            <title>1.0.13</title>
+            <pubDate>Sat, 26 Dec 2026 08:56:28 +0700</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Thobar kini menyatu dengan Dock: gaya kaca, ukuran, dan gerakan keluar masuknya mengikuti Dock dan pengaturan Mac Anda. Ada widget Tholox di galeri widget Mac. Studio Plus lebih mudah: pilih tujuannya, sisanya dibantu. Baru: Tetap Nyala menjaga Mac tidak tidur, bisa juga saat laptop ditutup (perlu sandi Mac; berhenti sendiri saat baterai tinggal 5%).
+            <description sparkle:format="markdown"><![CDATA[Thobar tidak lagi terpotong saat ukuran Dock berubah. Baru di Thobar (nyalakan lewat klik kanan, Isi Thobar): rapat berikutnya dari Kalender, notulen, dan transkrip yang diproses di Mac tanpa menyimpan suara (perlu macOS 26). Baru di notch: teleprompter, naskah bergulir di bawah kamera. Widget Mac kini 14 jenis dengan tampilan baru.
 
-Thobar now blends in with the Dock: its glass, size and slide in and out follow the Dock and your Mac settings. Tholox widgets are available in the Mac widget gallery. Studio Plus is easier: pick a goal and it helps with the rest. New: Keep Awake stops your Mac from sleeping, even with the lid closed (needs your Mac password; stops by itself at 5% battery).
+Thobar no longer gets cut off when the Dock changes size. New in Thobar (right-click to add them): your next meeting from Calendar, meeting notes, and transcripts processed on your Mac without keeping audio (needs macOS 26). New in the notch: a teleprompter that scrolls your script right below the camera. Mac widgets now come in 14 kinds with a new look.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.12/JusiNotch-1.0.12-update.zip" length="10017169" type="application/octet-stream" sparkle:edSignature="vdB0jlGJiFt9nkJ8YaFV6rIgisnK43PPHdDX08R83pDbpSeUGUYBK5bgjk1OHhRjNkyqVY3jCaAWNYkYseBACw=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.13/JusiNotch-1.0.13-update.zip" length="10659577" type="application/octet-stream" sparkle:edSignature="MPpRuCsPSxWnC5NNT21gkDTZMShlw0OZYQK/o76XDKwDe4IWZobm4AT1uGHCaGtFLJZgns0fPk+QiXQ22JDICA=="/>
         </item>
     </channel>
 </rss>
