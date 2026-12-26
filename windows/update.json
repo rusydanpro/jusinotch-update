@@ -1,9 +1,9 @@
 {
-  "build": 45,
+  "build": 46,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64746629,
-  "sha256": "830502175840208c885d94fe82322da74a66aecdb26e1a525ee2b201b9193d3f",
-  "notesId": "Tugas yang sudah selesai kini mudah dihapus, sekaligus atau satu per satu, dan bisa dikembalikan. Riwayat salinan dan berkas di tray bisa dihapus satu per satu, kota jam dunia bisa diganti, dan catatan di notch selalu sama dengan yang di desktop.",
-  "notesEn": "Completed tasks are now easy to delete, all at once or one by one, and can be brought back. Clipboard items and tray files can be removed one by one, world clock cities can be changed, and notes in the notch always match the desktop."
+  "size": 64777248,
+  "sha256": "8fad03247b7623ebb730d801f271211b93f782e4297aada6cb53b662ef45d332",
+  "notesId": "Bentuk baru: Kapsul, mengambang di bawah tepi atas layar. Pilih di tab Sakelar, baris Bentuk. Saat musik dan timer berjalan bersamaan, timer tampil di gelembung kecil di sampingnya. Menu ikon Tholox kini punya Buka Tholox.",
+  "notesEn": "A new shape: Capsule, floating just below the top edge of the screen. Choose it in the Switches tab, under Shape. When music and a timer run together, the timer shows in a small bubble beside it. The Tholox icon menu now has Open Tholox."
 }
