@@ -1,9 +1,9 @@
 {
-  "build": 42,
+  "build": 43,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64715851,
-  "sha256": "e71974a5ec631ea4a6ecffab410228849f6cc8ef965ae816a92dbb79e98b40b5",
-  "notesId": "Subtitle otomatis untuk video apa pun dan transkrip rapat, semuanya dibaca di PC-mu tanpa internet (unduh 200 MB sekali). Ada juga teleprompter di notch, Notulen, rapat berikutnya, dan ubin dock baru. Screen saver musik tidak macet lagi dan liriknya tepat waktu.",
-  "notesEn": "Automatic subtitles for any video and meeting transcripts, all read on your PC without internet (one 200 MB download). Also a teleprompter in the notch, meeting notes, your next meeting, and new dock tiles. The music screen saver no longer freezes and its lyrics are on time."
+  "size": 64696084,
+  "sha256": "73429cc58a069a09f8ba6744c841c43961e4c46d3e85aa03b3f7fd38285144cb",
+  "notesId": "Tetap Nyala kini lebih hemat dan adem: saat PC ditinggal, prosesor didinginkan dan layar meredup bertahap, tetapi PC tetap menyala dan pekerjaanmu tetap jalan. Sentuh mouse atau keyboard, semuanya langsung kembali.",
+  "notesEn": "Keep Awake now saves more power and runs cooler: when you step away, the processor cools down and the screen dims step by step, while your PC stays on and keeps working. Touch the mouse or keyboard and everything comes right back."
 }
