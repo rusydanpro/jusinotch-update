@@ -1,9 +1,9 @@
 {
-  "build": 46,
+  "build": 47,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64777248,
-  "sha256": "8fad03247b7623ebb730d801f271211b93f782e4297aada6cb53b662ef45d332",
-  "notesId": "Bentuk baru: Kapsul, mengambang di bawah tepi atas layar. Pilih di tab Sakelar, baris Bentuk. Saat musik dan timer berjalan bersamaan, timer tampil di gelembung kecil di sampingnya. Menu ikon Tholox kini punya Buka Tholox.",
-  "notesEn": "A new shape: Capsule, floating just below the top edge of the screen. Choose it in the Switches tab, under Shape. When music and a timer run together, the timer shows in a small bubble beside it. The Tholox icon menu now has Open Tholox."
+  "size": 64767936,
+  "sha256": "6167e114ab71a6d76b8e52cfc546364efc4cf86d164f52451f351e6f7c0cd077",
+  "notesId": "Ikon mikrofon dan kamera kini muncul saat sedang dipakai, termasuk di Windows 11 terbaru. Baru di tab Sakelar: Tampil, pilih Otomatis, Selalu, atau Sembunyi. Tulisan di kaca paling bening tetap terbaca di latar terang.",
+  "notesEn": "The microphone and camera icons now appear while in use, including on the latest Windows 11. New in the Switches tab: Visibility, choose Automatic, Always or Hidden. Text on the clearest glass stays readable over bright backgrounds."
 }
