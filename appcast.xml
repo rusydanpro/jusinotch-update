@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.17</title>
-            <pubDate>Sun, 27 Dec 2026 01:44:40 +0700</pubDate>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
+            <title>1.0.18</title>
+            <pubDate>Sun, 27 Dec 2026 02:46:52 +0700</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: pilih bentuk Notch atau Kapsul di tab Sakelar. Kapsul mengambang dengan semua sudut membulat, dan timer tampil di gelembung kecil saat musik diputar. Di Mac bernotch, Kapsul menyatu dengan notch aslinya. Ada juga dukungan awal untuk MacBook Pro dengan Dynamic Island: Tholox tampil di bawah menu bar dan bisa dibuka dengan sentuhan.
+            <description sparkle:format="markdown"><![CDATA[Baru: di MacBook bernotch, Kapsul kini terpisah di samping notch, menciut setelah beberapa detik, dan tidak menutupi menu atau ikon. Pilih kapan notch tampil: Otomatis, Selalu, atau Sembunyi (tab Sakelar). Menu aplikasi dan ikon yang tertutup notch kini mengintip di tepinya, dan sisanya ada di dropdown. Letak menu dan ikon dibaca dengan izin Aksesibilitas.
 
-New: choose between the Notch and Capsule shapes in the Switches tab. The Capsule floats with every corner rounded, and the timer moves to a small bubble while music plays. On Macs with a notch, the Capsule blends into it. There is also early support for the MacBook Pro with Dynamic Island: Tholox sits below the menu bar and opens with a tap.
+New: on MacBooks with a notch, the Capsule now sits beside the notch, shrinks after a few seconds, and does not cover menus or icons. Choose when the notch shows: Automatic, Always, or Hidden (Switch tab). App menus and icons covered by the notch now peek from its edges, with the rest in a dropdown. Menu and icon positions are read with Accessibility permission.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.17/JusiNotch-1.0.17-update.zip" length="10858656" type="application/octet-stream" sparkle:edSignature="dm71EwUcGnLm5tUH5n/VWBGGr/brAwbv63ZFyOYrNBjBZwlr1OVK4AawRifcRzr1pTCYEye9UBSV7B6HpQeWCQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.18/JusiNotch-1.0.18-update.zip" length="10931219" type="application/octet-stream" sparkle:edSignature="rhELV54nIakhTQOImLZKp/c+m8/E3sJ+TqWcqSY5m/TUPiCE1iKE2yaXh2HQRcCz7y9bhk8QRMFv3l+dJDrIBg=="/>
         </item>
     </channel>
 </rss>
