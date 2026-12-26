@@ -1,9 +1,9 @@
 {
-  "build": 43,
+  "build": 44,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64696084,
-  "sha256": "73429cc58a069a09f8ba6744c841c43961e4c46d3e85aa03b3f7fd38285144cb",
-  "notesId": "Tetap Nyala kini lebih hemat dan adem: saat PC ditinggal, prosesor didinginkan dan layar meredup bertahap, tetapi PC tetap menyala dan pekerjaanmu tetap jalan. Sentuh mouse atau keyboard, semuanya langsung kembali.",
-  "notesEn": "Keep Awake now saves more power and runs cooler: when you step away, the processor cools down and the screen dims step by step, while your PC stays on and keeps working. Touch the mouse or keyboard and everything comes right back."
+  "size": 64736183,
+  "sha256": "03eb6a711b15c9728f95e3829d455cb31c4bc783c779c1e342b3972d46305877",
+  "notesId": "Notch terbuka lebih mulus, terutama di PC yang lebih lambat. Notch tidak lagi menutup hanya karena kursor keluar sedikit, dan tetap terbuka saat kamu menggeser slider. Jendela pilih file kini muncul di depan dan bisa digeser.",
+  "notesEn": "The notch opens more smoothly, especially on slower PCs. It no longer closes when the pointer slips just outside, and stays open while you drag a slider. File picker windows now appear in front and can be moved."
 }
