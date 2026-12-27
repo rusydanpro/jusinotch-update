@@ -1,9 +1,9 @@
 {
-  "build": 50,
+  "build": 51,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64801940,
-  "sha256": "a7286fe41b92d365521fee4cc80adf416a96abe3039be43ef538b73be29b3548",
-  "notesId": "Notifikasi kini masuk dan keluar jauh lebih mulus. Tata letak semua tab lebih rapi dan selaras dengan versi Mac. Tab lain disiapkan lebih awal, jadi lebih lancar saat pertama dibuka.",
-  "notesEn": "Notifications now slide in and out much more smoothly. Every tab has a tidier layout that matches the Mac version. Other tabs are prepared ahead of time, so they open more smoothly the first time."
+  "size": 64800893,
+  "sha256": "fb8dffb254bcc5623c00ef8ced701c3439b2a61d331573bbe71fcc650022e371",
+  "notesId": "Lebih ringan di PC berspesifikasi rendah: membuka tab Bersih, berganti tab, dan notifikasi kini jauh lebih lancar. Teks lebih mudah dibaca. Tombol kecil lebih mudah diklik dan punya nama untuk pembaca layar.",
+  "notesEn": "Lighter on low-spec PCs: opening the Clean tab, switching tabs, and notifications are now much smoother. Text is easier to read. Small buttons are easier to click and have names for screen readers."
 }
