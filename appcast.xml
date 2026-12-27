@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.19</title>
-            <pubDate>Sun, 27 Dec 2026 13:08:34 +0700</pubDate>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
+            <title>1.0.20</title>
+            <pubDate>Sun, 27 Dec 2026 15:44:55 +0700</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: Kapsul kini jauh lebih kecil. Musik, timer, dan pengisian daya tampil lengkap beberapa detik saat baru mulai, lalu menciut. Lirik di Kapsul terlihat selama tampilan lengkap itu; untuk lirik yang terus tampil, pakai Lirik & Subtitle di tab Sakelar. Bentuk Notch tidak berubah.
+            <description sparkle:format="markdown"><![CDATA[Baru: lirik lagu kini terus tampil di Kapsul selama lagunya diputar, juga di samping notch pada MacBook bernotch bila tempatnya cukup. Kemajuan timer terlihat sebagai garis di tepi Kapsul kecil dan gelembung timer. Bentuk Notch tidak berubah.
 
-New: the Capsule is now much smaller. Music, timers, and charging show in full for a few seconds when they start, then shrink. Lyrics in the Capsule are visible during that full view; for lyrics that stay on screen, use Lyrics & Subtitles in the Switch tab. The Notch shape is unchanged.
+New: song lyrics now stay visible in the Capsule while the song plays, including beside the notch on MacBooks with a notch when there is room. Timer progress shows as a line around the small Capsule and the timer bubble. The Notch shape is unchanged.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.19/JusiNotch-1.0.19-update.zip" length="10932752" type="application/octet-stream" sparkle:edSignature="G/S/jsw44Pf9vvQM4jf6sOxZBSaYBsAYuhzTgvUAlvXcNQEe53wBqO4BDpiksFVw+XXpK2KS+N/KvahNPhLbAA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.20/JusiNotch-1.0.20-update.zip" length="10956524" type="application/octet-stream" sparkle:edSignature="CqBCkkqiGqkzLKdKWrfLu34lXx1mIlT6+cJlRp7rap2Ykz8ynZORTboTg7VVKRaDVhl60cXkexzdVTK4EadbDg=="/>
         </item>
     </channel>
 </rss>
