@@ -1,9 +1,9 @@
 {
-  "build": 51,
+  "build": 52,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64800893,
-  "sha256": "fb8dffb254bcc5623c00ef8ced701c3439b2a61d331573bbe71fcc650022e371",
-  "notesId": "Lebih ringan di PC berspesifikasi rendah: membuka tab Bersih, berganti tab, dan notifikasi kini jauh lebih lancar. Teks lebih mudah dibaca. Tombol kecil lebih mudah diklik dan punya nama untuk pembaca layar.",
-  "notesEn": "Lighter on low-spec PCs: opening the Clean tab, switching tabs, and notifications are now much smoother. Text is easier to read. Small buttons are easier to click and have names for screen readers."
+  "size": 64823537,
+  "sha256": "da3942a8e41ca5bc0a82469734e98a4ae88d6c54c9af6c9d880d7879f5a7075c",
+  "notesId": "Bentuk Kapsul: lirik lagu kini terus tampil selama lagu diputar. Sisa waktu timer terlihat sebagai garis tipis di tepi kapsul, dan tulisan Selesai muncul saat timer habis selagi musik berjalan.",
+  "notesEn": "Capsule shape: song lyrics now stay visible while the song plays. Remaining timer time appears as a thin line along the capsule edge, and Done appears when a timer ends while music is playing."
 }
