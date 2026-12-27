@@ -1,9 +1,9 @@
 {
-  "build": 49,
+  "build": 50,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64809457,
-  "sha256": "42658648b5c10daaeded3ea26cdbdbba6514c7a20ffa9ab12bd233883093c542",
-  "notesId": "Kapsul kini jauh lebih kecil dan pas di tengah menu bar. Musik dan timer tampil lengkap selama 4 detik, lalu menciut ke isi yang paling perlu. Bentuk Notch tidak berubah.",
-  "notesEn": "The Capsule is now much smaller and sits centered in the menu bar. Music and timers show in full for 4 seconds, then shrink to the essentials. The Notch shape is unchanged."
+  "size": 64801940,
+  "sha256": "a7286fe41b92d365521fee4cc80adf416a96abe3039be43ef538b73be29b3548",
+  "notesId": "Notifikasi kini masuk dan keluar jauh lebih mulus. Tata letak semua tab lebih rapi dan selaras dengan versi Mac. Tab lain disiapkan lebih awal, jadi lebih lancar saat pertama dibuka.",
+  "notesEn": "Notifications now slide in and out much more smoothly. Every tab has a tidier layout that matches the Mac version. Other tabs are prepared ahead of time, so they open more smoothly the first time."
 }
