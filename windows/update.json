@@ -1,9 +1,9 @@
 {
-  "build": 48,
+  "build": 49,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64786081,
-  "sha256": "ab8f433305d83dfe2aacc0adedff6f3cbdd5de6ffb459e926c8473cad1a86726",
-  "notesId": "Selagi Thobar menyala, popup notifikasi Windows diganti banner ala Mac di kanan atas: klik untuk membuka, tekan tombolnya, atau balas. Mematikan Thobar mengembalikan popup Windows. Bisa dimatikan di jendela Tampilan.",
-  "notesEn": "While Thobar is on, Windows notification pop-ups are replaced by Mac-style banners at the top right: click to open, use the buttons, or reply. Turning Thobar off brings the Windows pop-ups back. You can turn it off in the Appearance window."
+  "size": 64809457,
+  "sha256": "42658648b5c10daaeded3ea26cdbdbba6514c7a20ffa9ab12bd233883093c542",
+  "notesId": "Kapsul kini jauh lebih kecil dan pas di tengah menu bar. Musik dan timer tampil lengkap selama 4 detik, lalu menciut ke isi yang paling perlu. Bentuk Notch tidak berubah.",
+  "notesEn": "The Capsule is now much smaller and sits centered in the menu bar. Music and timers show in full for 4 seconds, then shrink to the essentials. The Notch shape is unchanged."
 }
