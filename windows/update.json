@@ -1,9 +1,9 @@
 {
-  "build": 55,
+  "build": 56,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65396312,
-  "sha256": "5373d1b966b74b2fb1986b2060f43cdb4265d887757dccca9e449887cd9a6b4a",
-  "notesId": "Lebih ringan: dock dan lirik mengambang gaya Mengalir digambar mesin baru. Tampilan dan cara pakainya tetap sama. Bila mesin baru tidak bisa jalan di PC kamu, Tholox otomatis memakai cara lama.",
-  "notesEn": "Lighter: the dock and the Flow style of floating lyrics are drawn by a new engine. They look and work the same. If the new engine can\u0027t run on your PC, Tholox automatically uses the old one."
+  "size": 65407224,
+  "sha256": "6b83fe5cbe76098116d507a633c9f6e268b487bc87ed91dcc43b3bb6d7c0d974",
+  "notesId": "Baru: selagi Thobar menyala, Win\u002BS membuka pencarian Tholox, Win\u002BA Pusat Kontrol, Win\u002BN notifikasi, dan Win\u002Bangka aplikasi di dock. Bisa dimatikan di jendela Tampilan. Perbaikan: ikon desktop tidak lagi tertimpa menu bar.",
+  "notesEn": "New: while Thobar is on, Win\u002BS opens Tholox search, Win\u002BA Control Center, Win\u002BN notifications, and Win\u002Bnumber the apps in the dock. You can turn this off in the Appearance window. Fixed: desktop icons no longer end up behind the menu bar."
 }
