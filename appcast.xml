@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.22</title>
-            <pubDate>Mon, 28 Dec 2026 15:51:48 +0700</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+            <title>1.0.23</title>
+            <pubDate>Mon, 28 Dec 2026 21:38:39 +0700</pubDate>
+            <sparkle:version>34</sparkle:version>
+            <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: lirik lagu kini jauh lebih ringan untuk baterai, dengan tampilan yang sama. Notch juga tidak lagi memeriksa daftar aplikasi tepat saat mulai terbuka. Menu logo punya Uninstall Tholox yang mengembalikan setelan Mac Anda; lisensi tetap tersimpan.
+            <description sparkle:format="markdown"><![CDATA[Kontrol HP (paket Max) diperbarui: mode game dengan tombol yang bisa diatur, gambar atau tanda tangan dari HP langsung ditempel ke Mac, screenshot Mac dari HP lengkap dengan coret dan potong, serta tampilan layar penuh. Tombol yang tertahan lepas sendiri bila sambungan HP terputus.
 
-New: song lyrics are now much lighter on battery, with the same look. The notch also no longer checks the list of running apps just as it starts to open. The logo menu now has Uninstall Tholox, which restores your Mac settings; your license is kept.
+New: phone control (Max plan) now has a game mode with buttons you can arrange, drawings or signatures from your phone pasted straight into your Mac, Mac screenshots from your phone with markup and crop, and a full-screen view. Held keys are released on their own if the phone disconnects.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.22/JusiNotch-1.0.22-update.zip" length="11051927" type="application/octet-stream" sparkle:edSignature="P5Kk+Fu1dbtAh8O29NIN2Gy85YIbcoz85JxrDtaQCICvMKz6G14GVDsWNxSQ0MXwoOeLX/54UMLPH960KdHSBA=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.23/JusiNotch-1.0.23-update.zip" length="11115288" type="application/octet-stream" sparkle:edSignature="E6N2eZG3L6He2fhl0nB8uSvo7X1NNmeQyZNbLl6RBXGTFpS39S+izNbXxyBdtNjZaLIptF5z74bZSqyhpbSyCQ=="/>
         </item>
     </channel>
 </rss>
