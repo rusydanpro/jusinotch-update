@@ -1,9 +1,9 @@
 {
-  "build": 57,
+  "build": 58,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65402158,
-  "sha256": "21a6600fa6a5a1b2866c2044f65195b798c01665de6026dcbfad46cce9ff4dc2",
-  "notesId": "Perbaikan: slider kepekatan kaca tidak lagi terkunci. Menggesernya langsung menyalakan efek kaca, walau efek transparansi Windows mati. Perubahan setelan itu juga langsung terbaca tanpa membuka ulang Tholox.",
-  "notesEn": "Fixed: the glass opacity slider no longer gets locked. Moving it turns the glass effect on right away, even when Windows transparency effects are off. Changes to that setting are also picked up without reopening Tholox."
+  "size": 65415355,
+  "sha256": "88bc405ea6fe11c1935126797868b8103d9171a05cdb90013ef4c508c79f9dc4",
+  "notesId": "Baru di Kontrol HP: layar penuh tanpa bilah browser, mode game dengan tombol yang bisa diatur, gambar dan tanda tangan yang bisa ditempel ke komputer, serta screenshot yang bisa diedit, disalin, dan disimpan. Menunya juga lebih mudah. Di iPhone, bilah browser tidak bisa hilang sepenuhnya. Perbaikan: widget desktop kini juga tampil kaca di wallpaper warna polos dan format gambar baru.",
+  "notesEn": "New in phone control: full screen without browser bars, a game mode with buttons you can arrange, drawings and signatures you can paste into the computer, and screenshots you can edit, copy and save. The menu is simpler too. On iPhone the browser bars cannot be hidden completely. Fixed: desktop widgets now also look like glass on plain color wallpapers and newer image formats."
 }
