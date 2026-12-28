@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.20</title>
-            <pubDate>Sun, 27 Dec 2026 15:44:55 +0700</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.0.20</sparkle:shortVersionString>
+            <title>1.0.21</title>
+            <pubDate>Mon, 28 Dec 2026 11:41:15 +0700</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.0.21</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Baru: lirik lagu kini terus tampil di Kapsul selama lagunya diputar, juga di samping notch pada MacBook bernotch bila tempatnya cukup. Kemajuan timer terlihat sebagai garis di tepi Kapsul kecil dan gelembung timer. Bentuk Notch tidak berubah.
+            <description sparkle:format="markdown"><![CDATA[Baru: Thobar kini turun dan naik mulus bersama Dock saat Anda menggeser tiga jari ke aplikasi layar penuh, dan tetap di tempatnya saat pindah desktop. Kacanya juga lebih bening, dengan tepi terang seperti Dock.
 
-New: song lyrics now stay visible in the Capsule while the song plays, including beside the notch on MacBooks with a notch when there is room. Timer progress shows as a line around the small Capsule and the timer bubble. The Notch shape is unchanged.
+New: Thobar now slides down and up smoothly with the Dock when you swipe three fingers to a full screen app, and stays in place when you switch desktops. Its glass is also clearer, with a bright edge like the Dock.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.20/JusiNotch-1.0.20-update.zip" length="10956524" type="application/octet-stream" sparkle:edSignature="CqBCkkqiGqkzLKdKWrfLu34lXx1mIlT6+cJlRp7rap2Ykz8ynZORTboTg7VVKRaDVhl60cXkexzdVTK4EadbDg=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.21/JusiNotch-1.0.21-update.zip" length="10965020" type="application/octet-stream" sparkle:edSignature="lCC6XJ5aq3O8D0sqEAGkIvKTo2syRDPRvWMLJ5aHX3qXwF7q8K9nFhbOxGnCEz4cts+i9Y6OqjVBpM/i/0ZoAQ=="/>
         </item>
     </channel>
 </rss>
