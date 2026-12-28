@@ -1,9 +1,9 @@
 {
-  "build": 54,
+  "build": 55,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 64830253,
-  "sha256": "bb99c41edf74afa02f017493f718cf5a67705140e4ee8f3802fb2a576a67b4d9",
-  "notesId": "Baru: Uninstall Tholox di menu logo Tholox. Supaya tidak salah klik, kamu diminta mengetik uninstall dulu. Tampilan Windows dikembalikan seperti semula, dan lisensi tetap tersimpan.",
-  "notesEn": "New: Uninstall Tholox in the Tholox logo menu. To prevent accidental clicks, you type uninstall first. Windows is put back the way it was, and your license is kept."
+  "size": 65396312,
+  "sha256": "5373d1b966b74b2fb1986b2060f43cdb4265d887757dccca9e449887cd9a6b4a",
+  "notesId": "Lebih ringan: dock dan lirik mengambang gaya Mengalir digambar mesin baru. Tampilan dan cara pakainya tetap sama. Bila mesin baru tidak bisa jalan di PC kamu, Tholox otomatis memakai cara lama.",
+  "notesEn": "Lighter: the dock and the Flow style of floating lyrics are drawn by a new engine. They look and work the same. If the new engine can\u0027t run on your PC, Tholox automatically uses the old one."
 }
