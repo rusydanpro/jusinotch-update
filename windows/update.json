@@ -1,9 +1,9 @@
 {
-  "build": 56,
+  "build": 57,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65407224,
-  "sha256": "6b83fe5cbe76098116d507a633c9f6e268b487bc87ed91dcc43b3bb6d7c0d974",
-  "notesId": "Baru: selagi Thobar menyala, Win\u002BS membuka pencarian Tholox, Win\u002BA Pusat Kontrol, Win\u002BN notifikasi, dan Win\u002Bangka aplikasi di dock. Bisa dimatikan di jendela Tampilan. Perbaikan: ikon desktop tidak lagi tertimpa menu bar.",
-  "notesEn": "New: while Thobar is on, Win\u002BS opens Tholox search, Win\u002BA Control Center, Win\u002BN notifications, and Win\u002Bnumber the apps in the dock. You can turn this off in the Appearance window. Fixed: desktop icons no longer end up behind the menu bar."
+  "size": 65402158,
+  "sha256": "21a6600fa6a5a1b2866c2044f65195b798c01665de6026dcbfad46cce9ff4dc2",
+  "notesId": "Perbaikan: slider kepekatan kaca tidak lagi terkunci. Menggesernya langsung menyalakan efek kaca, walau efek transparansi Windows mati. Perubahan setelan itu juga langsung terbaca tanpa membuka ulang Tholox.",
+  "notesEn": "Fixed: the glass opacity slider no longer gets locked. Moving it turns the glass effect on right away, even when Windows transparency effects are off. Changes to that setting are also picked up without reopening Tholox."
 }
