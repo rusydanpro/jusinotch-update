@@ -1,9 +1,9 @@
 {
-  "build": 60,
+  "build": 61,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65660484,
-  "sha256": "afd4c6afaef81bbcc37f66c05f69344f92bda3610301069d69d50ec70feed7d3",
-  "notesId": "Gerak notch, menu bar, dan teleprompter lebih rata dan halus. Perbaikan Kontrol dari HP: notch dan dock tidak lagi macet bila HP ditutup atau terputus saat sedang menekan.",
-  "notesEn": "Smoother, more even motion for the notch, menu bar, and teleprompter. Phone control fix: the notch and dock no longer get stuck when the phone is closed or disconnects during a press."
+  "size": 65665780,
+  "sha256": "1a4d533d65553093f2a162a6e712cde9f78549023d453bced986ce0a002c3382",
+  "notesId": "Lebih hemat memori saat diam. Setelan dan catatan dipulihkan dari cadangan bila berkasnya rusak. Lisensi, Kontrol dari HP, Max, dan unduhan pembaruan lebih tahan gangguan.",
+  "notesEn": "Uses less memory while idle. Settings and notes are restored from a backup if their file gets damaged. Licenses, phone control, Max, and update downloads are more reliable."
 }
