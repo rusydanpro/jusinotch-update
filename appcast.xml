@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.24</title>
-            <pubDate>Wed, 30 Dec 2026 13:38:41 +0700</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
+            <title>1.0.25</title>
+            <pubDate>Wed, 30 Dec 2026 17:03:11 +0700</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Pratinjau jendela saat ikon diarahkan di Dock dan saat Command-Tab (perlu izin Aksesibilitas; isi jendela tampil dengan izin Perekaman Layar; bisa dimatikan di tab Sakelar). Panel notch lebih ringan dan lebih mulus. Max menyala lagi sendiri setelah Tholox dibuka ulang, dan tombol "Susun layar" bekerja. Kontrol HP lebih tahan gangguan: porta terpakai, disk penuh, dan perangkat lain yang salah masuk tidak lagi mengganggu. Bila jam Mac salah saat membayar, Tholox sekarang memberi tahu.
+            <description sparkle:format="markdown"><![CDATA[Paket kini lebih sederhana: Basic dan Tholox Extra. Extra berisi semua fitur Basic, Studio, dan Perangkat (kursor dan keyboard bersama, kontrol dari HP). Satu lisensi untuk satu komputer; komputer kedua cukup tambah 50%. Pembeli Plus tetap memakai paketnya, dan pembeli Max kini tampil sebagai Tholox Extra.
 
-New: window previews when you point at a Dock icon and in Command-Tab (needs Accessibility access; window contents need Screen Recording access; you can turn it off in Switches). The notch panel is lighter and smoother. Max starts again on its own after you reopen Tholox, and the "Arrange" button works. Phone control copes better with a busy port, a full disk, and other devices that fail to sign in. If the Mac's clock is wrong when you pay, Tholox now tells you.
+Plans are simpler now: Basic and Tholox Extra. Extra includes everything in Basic, plus Studio and Devices (shared cursor and keyboard, phone control). One license covers one computer; add a second one for 50% more. Plus customers keep their plan, and Max customers now see Tholox Extra.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.24/JusiNotch-1.0.24-update.zip" length="11278231" type="application/octet-stream" sparkle:edSignature="ian2UYCrMmWkSDuYYDF7u0W5OZl5vAnhHwzJksRpKNBCkQPc7eItpSu/hYWAeBRAoHCtPAADbgNIgCmKNa2bCw=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.25/JusiNotch-1.0.25-update.zip" length="11274216" type="application/octet-stream" sparkle:edSignature="ajwkEM1HKbpoaosmd8b5kjHzvcUQntbdNhoJrmGD01FQgA9H2H8fqwua4tTM7NHAjNeqpBstJGZQ9r4GBhI5Cw=="/>
         </item>
     </channel>
 </rss>
