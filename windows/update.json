@@ -1,9 +1,9 @@
 {
-  "build": 59,
+  "build": 60,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65642927,
-  "sha256": "cc0eb0e71c584250e5ace6142eee526f37c5ce17c1277c4ea239227cc79799d9",
-  "notesId": "Baru: ukuran widget desktop bisa diatur dengan menarik ujungnya, dan kacanya mengikuti latar selagi digeser. Ikon yang tidak muat di menu bar mengintip utuh dari balik notch. Lirik live untuk siaran sekarang sama dengan lirik mengambang. Gerak notch lebih ringan. Perbaikan: widget kini tetap tampil di layar kecil.",
-  "notesEn": "New: resize desktop widgets by dragging a corner, and their glass follows the background while you move them. Icons that do not fit in the menu bar peek out from behind the notch. Live lyrics for streaming now match the floating lyrics. Notch motion is lighter. Fixed: widgets now stay visible on small screens."
+  "size": 65660484,
+  "sha256": "afd4c6afaef81bbcc37f66c05f69344f92bda3610301069d69d50ec70feed7d3",
+  "notesId": "Gerak notch, menu bar, dan teleprompter lebih rata dan halus. Perbaikan Kontrol dari HP: notch dan dock tidak lagi macet bila HP ditutup atau terputus saat sedang menekan.",
+  "notesEn": "Smoother, more even motion for the notch, menu bar, and teleprompter. Phone control fix: the notch and dock no longer get stuck when the phone is closed or disconnects during a press."
 }
