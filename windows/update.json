@@ -1,9 +1,9 @@
 {
-  "build": 61,
+  "build": 62,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65665780,
-  "sha256": "1a4d533d65553093f2a162a6e712cde9f78549023d453bced986ce0a002c3382",
-  "notesId": "Lebih hemat memori saat diam. Setelan dan catatan dipulihkan dari cadangan bila berkasnya rusak. Lisensi, Kontrol dari HP, Max, dan unduhan pembaruan lebih tahan gangguan.",
-  "notesEn": "Uses less memory while idle. Settings and notes are restored from a backup if their file gets damaged. Licenses, phone control, Max, and update downloads are more reliable."
+  "size": 65642548,
+  "sha256": "bedfa92ff19109895bfe69830e26b1827d6272399a4de907fd748d954811a939",
+  "notesId": "Paket lebih sederhana: Basic dan Tholox Extra (Basic, Studio, dan Perangkat) dengan harga baru. Tholox Max sekarang bernama Tholox Extra; paket dan token yang sudah ada tetap berlaku.",
+  "notesEn": "Simpler plans: Basic and Tholox Extra (Basic, Studio, and Devices) at a new price. Tholox Max is now called Tholox Extra; existing plans and tokens keep working."
 }
