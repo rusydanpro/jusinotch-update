@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.23</title>
-            <pubDate>Mon, 28 Dec 2026 21:38:39 +0700</pubDate>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>1.0.23</sparkle:shortVersionString>
+            <title>1.0.24</title>
+            <pubDate>Wed, 30 Dec 2026 13:38:41 +0700</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Kontrol HP (paket Max) diperbarui: mode game dengan tombol yang bisa diatur, gambar atau tanda tangan dari HP langsung ditempel ke Mac, screenshot Mac dari HP lengkap dengan coret dan potong, serta tampilan layar penuh. Tombol yang tertahan lepas sendiri bila sambungan HP terputus.
+            <description sparkle:format="markdown"><![CDATA[Pratinjau jendela saat ikon diarahkan di Dock dan saat Command-Tab (perlu izin Aksesibilitas; isi jendela tampil dengan izin Perekaman Layar; bisa dimatikan di tab Sakelar). Panel notch lebih ringan dan lebih mulus. Max menyala lagi sendiri setelah Tholox dibuka ulang, dan tombol "Susun layar" bekerja. Kontrol HP lebih tahan gangguan: porta terpakai, disk penuh, dan perangkat lain yang salah masuk tidak lagi mengganggu. Bila jam Mac salah saat membayar, Tholox sekarang memberi tahu.
 
-New: phone control (Max plan) now has a game mode with buttons you can arrange, drawings or signatures from your phone pasted straight into your Mac, Mac screenshots from your phone with markup and crop, and a full-screen view. Held keys are released on their own if the phone disconnects.
+New: window previews when you point at a Dock icon and in Command-Tab (needs Accessibility access; window contents need Screen Recording access; you can turn it off in Switches). The notch panel is lighter and smoother. Max starts again on its own after you reopen Tholox, and the "Arrange" button works. Phone control copes better with a busy port, a full disk, and other devices that fail to sign in. If the Mac's clock is wrong when you pay, Tholox now tells you.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.23/JusiNotch-1.0.23-update.zip" length="11115288" type="application/octet-stream" sparkle:edSignature="E6N2eZG3L6He2fhl0nB8uSvo7X1NNmeQyZNbLl6RBXGTFpS39S+izNbXxyBdtNjZaLIptF5z74bZSqyhpbSyCQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.24/JusiNotch-1.0.24-update.zip" length="11278231" type="application/octet-stream" sparkle:edSignature="ian2UYCrMmWkSDuYYDF7u0W5OZl5vAnhHwzJksRpKNBCkQPc7eItpSu/hYWAeBRAoHCtPAADbgNIgCmKNa2bCw=="/>
         </item>
     </channel>
 </rss>
