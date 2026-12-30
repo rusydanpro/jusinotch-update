@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.25</title>
-            <pubDate>Wed, 30 Dec 2026 17:03:11 +0700</pubDate>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.0.25</sparkle:shortVersionString>
+            <title>1.0.26</title>
+            <pubDate>Wed, 30 Dec 2026 17:15:14 +0700</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Paket kini lebih sederhana: Basic dan Tholox Extra. Extra berisi semua fitur Basic, Studio, dan Perangkat (kursor dan keyboard bersama, kontrol dari HP). Satu lisensi untuk satu komputer; komputer kedua cukup tambah 50%. Pembeli Plus tetap memakai paketnya, dan pembeli Max kini tampil sebagai Tholox Extra.
+            <description sparkle:format="markdown"><![CDATA[Nama paket kini cukup "Extra" di seluruh aplikasi. Fitur dan lisensi tidak berubah.
 
-Plans are simpler now: Basic and Tholox Extra. Extra includes everything in Basic, plus Studio and Devices (shared cursor and keyboard, phone control). One license covers one computer; add a second one for 50% more. Plus customers keep their plan, and Max customers now see Tholox Extra.
+The plan is now simply called "Extra" throughout the app. Features and licenses are unchanged.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.25/JusiNotch-1.0.25-update.zip" length="11274216" type="application/octet-stream" sparkle:edSignature="ajwkEM1HKbpoaosmd8b5kjHzvcUQntbdNhoJrmGD01FQgA9H2H8fqwua4tTM7NHAjNeqpBstJGZQ9r4GBhI5Cw=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.26/JusiNotch-1.0.26-update.zip" length="11274104" type="application/octet-stream" sparkle:edSignature="+xus+9rkM55PNpnQt8NLtstDV8d5LIkJfNc8M2UCg6q4bpq68IzjtfnRl++9/htDhQutUTGkzwEEc4db/pOiAQ=="/>
         </item>
     </channel>
 </rss>
