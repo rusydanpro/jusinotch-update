@@ -1,9 +1,9 @@
 {
-  "build": 58,
+  "build": 59,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65415355,
-  "sha256": "88bc405ea6fe11c1935126797868b8103d9171a05cdb90013ef4c508c79f9dc4",
-  "notesId": "Baru di Kontrol HP: layar penuh tanpa bilah browser, mode game dengan tombol yang bisa diatur, gambar dan tanda tangan yang bisa ditempel ke komputer, serta screenshot yang bisa diedit, disalin, dan disimpan. Menunya juga lebih mudah. Di iPhone, bilah browser tidak bisa hilang sepenuhnya. Perbaikan: widget desktop kini juga tampil kaca di wallpaper warna polos dan format gambar baru.",
-  "notesEn": "New in phone control: full screen without browser bars, a game mode with buttons you can arrange, drawings and signatures you can paste into the computer, and screenshots you can edit, copy and save. The menu is simpler too. On iPhone the browser bars cannot be hidden completely. Fixed: desktop widgets now also look like glass on plain color wallpapers and newer image formats."
+  "size": 65642927,
+  "sha256": "cc0eb0e71c584250e5ace6142eee526f37c5ce17c1277c4ea239227cc79799d9",
+  "notesId": "Baru: ukuran widget desktop bisa diatur dengan menarik ujungnya, dan kacanya mengikuti latar selagi digeser. Ikon yang tidak muat di menu bar mengintip utuh dari balik notch. Lirik live untuk siaran sekarang sama dengan lirik mengambang. Gerak notch lebih ringan. Perbaikan: widget kini tetap tampil di layar kecil.",
+  "notesEn": "New: resize desktop widgets by dragging a corner, and their glass follows the background while you move them. Icons that do not fit in the menu bar peek out from behind the notch. Live lyrics for streaming now match the floating lyrics. Notch motion is lighter. Fixed: widgets now stay visible on small screens."
 }
