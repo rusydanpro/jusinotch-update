@@ -1,9 +1,9 @@
 {
-  "build": 62,
+  "build": 63,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65642548,
-  "sha256": "bedfa92ff19109895bfe69830e26b1827d6272399a4de907fd748d954811a939",
-  "notesId": "Paket lebih sederhana: Basic dan Tholox Extra (Basic, Studio, dan Perangkat) dengan harga baru. Tholox Max sekarang bernama Tholox Extra; paket dan token yang sudah ada tetap berlaku.",
-  "notesEn": "Simpler plans: Basic and Tholox Extra (Basic, Studio, and Devices) at a new price. Tholox Max is now called Tholox Extra; existing plans and tokens keep working."
+  "size": 65656644,
+  "sha256": "e297a0b635c89ea0885ceaae0cb7be529c32117567a5a3a5870a91ba572e7b4c",
+  "notesId": "Nama paket di aplikasi sekarang cukup Extra, sejajar dengan Basic. Harga, fitur, dan token tidak berubah.",
+  "notesEn": "The plan is now simply called Extra in the app, next to Basic. Prices, features, and tokens are unchanged."
 }
