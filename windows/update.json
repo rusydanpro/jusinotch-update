@@ -1,9 +1,9 @@
 {
-  "build": 64,
+  "build": 65,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65648499,
-  "sha256": "637b504f274c901939c6c88c192a835ab460893481b37304aa246a06859752c1",
-  "notesId": "Kursor dari Mac atau PC lain bergerak lebih halus saat Wi-Fi tersendat.",
-  "notesEn": "The cursor coming from a Mac or another PC moves more smoothly when Wi-Fi stutters."
+  "size": 65664552,
+  "sha256": "a174c293c346b41389882120ed102dac0f271d90d19b17c01965d75339cc2e10",
+  "notesId": "Pembesaran dock dan gerak lain tidak lagi mati saat aplikasi lain mematikan animasi Windows sementara. Althom 0.6.0 atau lebih baru bisa diatur dari Pusat Kontrol bila terpasang.",
+  "notesEn": "Dock magnification and other motion no longer stop when another app temporarily turns off Windows animations. Althom 0.6.0 or later can be controlled from Control Center when installed."
 }
