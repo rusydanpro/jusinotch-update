@@ -3,16 +3,16 @@
     <channel>
         <title>JusiNotch</title>
         <item>
-            <title>1.0.26</title>
-            <pubDate>Wed, 30 Dec 2026 17:15:14 +0700</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+            <title>1.0.27</title>
+            <pubDate>Thu, 31 Dec 2026 14:08:30 +0700</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Nama paket kini cukup "Extra" di seluruh aplikasi. Fitur dan lisensi tidak berubah.
+            <description sparkle:format="markdown"><![CDATA[Kursor bersama lebih mulus saat Wi-Fi tersendat. Bila Althom versi terbaru terpasang, ubinnya muncul di halaman Sakelar untuk menyalakan atau mematikannya.
 
-The plan is now simply called "Extra" throughout the app. Features and licenses are unchanged.
+The shared cursor is smoother when Wi-Fi stutters. If the latest Althom is installed, its tile appears on the Switch page so you can turn it on or off.
 ]]></description>
-            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.26/JusiNotch-1.0.26-update.zip" length="11274104" type="application/octet-stream" sparkle:edSignature="+xus+9rkM55PNpnQt8NLtstDV8d5LIkJfNc8M2UCg6q4bpq68IzjtfnRl++9/htDhQutUTGkzwEEc4db/pOiAQ=="/>
+            <enclosure url="https://github.com/rusydanpro/jusinotch-update/releases/download/v1.0.27/JusiNotch-1.0.27-update.zip" length="11294796" type="application/octet-stream" sparkle:edSignature="Zc4CJi8nQw9DxAR9Kp4eVxVoxyIvejR+TpAMg49OwPZjwQYDk/YZ41/EnNI9g66MiMxtELHcLQfS5bWYLgyTCA=="/>
         </item>
     </channel>
 </rss>
