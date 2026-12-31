@@ -1,9 +1,9 @@
 {
-  "build": 65,
+  "build": 66,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65664552,
-  "sha256": "a174c293c346b41389882120ed102dac0f271d90d19b17c01965d75339cc2e10",
-  "notesId": "Pembesaran dock dan gerak lain tidak lagi mati saat aplikasi lain mematikan animasi Windows sementara. Althom 0.6.0 atau lebih baru bisa diatur dari Pusat Kontrol bila terpasang.",
-  "notesEn": "Dock magnification and other motion no longer stop when another app temporarily turns off Windows animations. Althom 0.6.0 or later can be controlled from Control Center when installed."
+  "size": 65662254,
+  "sha256": "d868fa121ebdf1e986164438165117efcf60c6fd0265c3200ad0ea8734204e0a",
+  "notesId": "Tetap Nyala kini langsung meredupkan layar dan menghemat prosesor begitu dinyalakan. Sentuh mouse atau keyboard untuk terang lagi.",
+  "notesEn": "Keep Awake now dims the screen and saves processor power as soon as it is turned on. Touch the mouse or keyboard to brighten it again."
 }
