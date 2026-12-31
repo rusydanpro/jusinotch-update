@@ -1,9 +1,9 @@
 {
-  "build": 63,
+  "build": 64,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65656644,
-  "sha256": "e297a0b635c89ea0885ceaae0cb7be529c32117567a5a3a5870a91ba572e7b4c",
-  "notesId": "Nama paket di aplikasi sekarang cukup Extra, sejajar dengan Basic. Harga, fitur, dan token tidak berubah.",
-  "notesEn": "The plan is now simply called Extra in the app, next to Basic. Prices, features, and tokens are unchanged."
+  "size": 65648499,
+  "sha256": "637b504f274c901939c6c88c192a835ab460893481b37304aa246a06859752c1",
+  "notesId": "Kursor dari Mac atau PC lain bergerak lebih halus saat Wi-Fi tersendat.",
+  "notesEn": "The cursor coming from a Mac or another PC moves more smoothly when Wi-Fi stutters."
 }
