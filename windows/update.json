@@ -1,9 +1,9 @@
 {
-  "build": 68,
+  "build": 69,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65655895,
-  "sha256": "2b609d4384780d98f8122adfe09364c83d33c00e04afaa4422e0b1da9ed00ac8",
-  "notesId": "Tholox kini menyala lagi sendiri bila terjadi galat, dan taskbar Windows selalu kembali. Clean juga tidak lagi menyentuh berkas milik Tholox.",
-  "notesEn": "Tholox now restarts itself after an error, and the Windows taskbar always comes back. Clean also no longer touches Tholox\u0027s own files."
+  "size": 65699371,
+  "sha256": "c824cef9afc170240c04e56541af8120a34ae2ba9292a22fcc1f72ee9a10f80b",
+  "notesId": "Widget desktop kini selalu sejajar, dan ukuran kecilnya punya format sendiri yang tetap mudah dibaca.",
+  "notesEn": "Desktop widgets now always line up, and their small sizes have a format of their own that stays easy to read."
 }
