@@ -1,9 +1,9 @@
 {
-  "build": 66,
+  "build": 67,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65662254,
-  "sha256": "d868fa121ebdf1e986164438165117efcf60c6fd0265c3200ad0ea8734204e0a",
-  "notesId": "Tetap Nyala kini langsung meredupkan layar dan menghemat prosesor begitu dinyalakan. Sentuh mouse atau keyboard untuk terang lagi.",
-  "notesEn": "Keep Awake now dims the screen and saves processor power as soon as it is turned on. Touch the mouse or keyboard to brighten it again."
+  "size": 65650604,
+  "sha256": "37dbf55646f3646d73d042900d3ef21e498cd0ac114386010dfb4a4e634edb6e",
+  "notesId": "Tombol menu bar, dock, dan seluruh Tholox kini mudah dipencet sampai ke tepi layar, dan menunya tidak tertutup sendiri atau berkedip.",
+  "notesEn": "Menu bar, dock and other Tholox buttons are now easy to click right up to the screen edges, and menus no longer close by themselves or flicker."
 }
