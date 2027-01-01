@@ -1,9 +1,9 @@
 {
-  "build": 67,
+  "build": 68,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65650604,
-  "sha256": "37dbf55646f3646d73d042900d3ef21e498cd0ac114386010dfb4a4e634edb6e",
-  "notesId": "Tombol menu bar, dock, dan seluruh Tholox kini mudah dipencet sampai ke tepi layar, dan menunya tidak tertutup sendiri atau berkedip.",
-  "notesEn": "Menu bar, dock and other Tholox buttons are now easy to click right up to the screen edges, and menus no longer close by themselves or flicker."
+  "size": 65655895,
+  "sha256": "2b609d4384780d98f8122adfe09364c83d33c00e04afaa4422e0b1da9ed00ac8",
+  "notesId": "Tholox kini menyala lagi sendiri bila terjadi galat, dan taskbar Windows selalu kembali. Clean juga tidak lagi menyentuh berkas milik Tholox.",
+  "notesEn": "Tholox now restarts itself after an error, and the Windows taskbar always comes back. Clean also no longer touches Tholox\u0027s own files."
 }
