@@ -1,9 +1,9 @@
 {
-  "build": 70,
+  "build": 71,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65938553,
-  "sha256": "39a69d03d61588661c492d653b7546c7f422162f748e09bbe4451c7e9494eea9",
-  "notesId": "Kubah, Mode Kerja, dan panduan singkat. Dock juga tidak lagi membebani prosesor saat ada aplikasi layar penuh.",
-  "notesEn": "Dome, Work Mode, and a short guide. The dock also no longer loads the processor behind full-screen apps."
+  "size": 65953994,
+  "sha256": "d82a1e2725b019e4ed0cdbaae43def317dc1c245624350963b29c9b9194ee162",
+  "notesId": "Harga baru yang lebih murah untuk Basic dan Extra, ditambah Kubah, Mode Kerja, dan panduan singkat.",
+  "notesEn": "New lower prices for Basic and Extra, plus Dome, Work Mode, and a short guide."
 }
