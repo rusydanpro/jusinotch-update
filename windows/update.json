@@ -1,9 +1,9 @@
 {
-  "build": 69,
+  "build": 70,
   "version": "1.0",
   "file": "JusiNotch-Setup.exe",
-  "size": 65699371,
-  "sha256": "c824cef9afc170240c04e56541af8120a34ae2ba9292a22fcc1f72ee9a10f80b",
-  "notesId": "Widget desktop kini selalu sejajar, dan ukuran kecilnya punya format sendiri yang tetap mudah dibaca.",
-  "notesEn": "Desktop widgets now always line up, and their small sizes have a format of their own that stays easy to read."
+  "size": 65938553,
+  "sha256": "39a69d03d61588661c492d653b7546c7f422162f748e09bbe4451c7e9494eea9",
+  "notesId": "Kubah, Mode Kerja, dan panduan singkat. Dock juga tidak lagi membebani prosesor saat ada aplikasi layar penuh.",
+  "notesEn": "Dome, Work Mode, and a short guide. The dock also no longer loads the processor behind full-screen apps."
 }
